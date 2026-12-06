@@ -1,4 +1,38 @@
 {
   "schemaVersion": 1,
-  "blocks": {}
+  "blocks": {
+    "180223": {
+      "location": "Sydney · Pyrmont Theatre",
+      "date": "2026-12-06",
+      "url": "https://luma.com/s4jcikzf",
+      "items": [
+        {
+          "start": "14:05",
+          "end": "14:15",
+          "title": "Welcome from MATS"
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Keynote with Yoshua Bengio"
+        },
+        {
+          "start": "14:45",
+          "end": "15:35",
+          "title": "Panel · What should the next 1,000 researchers do?"
+        },
+        {
+          "start": "15:35",
+          "end": "15:45",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:45",
+          "end": "17:00",
+          "title": "AI Safety Lightning Talks"
+        }
+      ]
+    }
+  }
 }
