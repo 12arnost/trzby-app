@@ -219,6 +219,66 @@
       "streamId": "39098591",
       "start": "2026-12-09T04:30:00.000Z",
       "end": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "room": "C3.2",
+      "streamId": "39098592",
+      "start": "2026-12-09T21:00:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "TikTok Entertainment Center",
+      "streamId": "39098593",
+      "start": "2026-12-09T22:00:00.000Z",
+      "end": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "room": "TikTok Entertainment Center",
+      "streamId": "39098594",
+      "start": "2026-12-10T02:30:00.000Z",
+      "end": "2026-12-10T04:00:00.000Z"
+    },
+    {
+      "room": "Darling Harbour Theatre",
+      "streamId": "39098595",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "Grand Ballroom B1",
+      "streamId": "39098596",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "Grand Ballroom B2 - B3",
+      "streamId": "39098597",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "Parkside 1",
+      "streamId": "39098598",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "Pyrmont Theatre",
+      "streamId": "39098599",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "TikTok Entertainment Center",
+      "streamId": "39098600",
+      "start": "2026-12-10T04:30:00.000Z",
+      "end": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "room": "Darling Harbour Theatre",
+      "streamId": "39098601",
+      "start": "2026-12-10T06:00:00.000Z",
+      "end": "2026-12-10T07:00:00.000Z"
     }
   ]
 }
