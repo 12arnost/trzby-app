@@ -122,6 +122,111 @@
         }
       ]
     },
+    "137510": {
+      "location": "Sydney · Hall 3",
+      "date": "2026-12-11",
+      "url": "https://meta-agents-workshop.github.io/#schedule",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:35",
+          "title": "Recursive agent optimization · Graham Neubig"
+        },
+        {
+          "start": "09:35",
+          "end": "09:50",
+          "title": "Oral talk · Task-agnostic environment preprocessing"
+        },
+        {
+          "start": "09:50",
+          "end": "10:05",
+          "title": "Oral talk · A language for agent harnesses"
+        },
+        {
+          "start": "10:05",
+          "end": "10:20",
+          "title": "Oral talk · Agentic evolution across LLMs"
+        },
+        {
+          "start": "10:20",
+          "end": "10:40",
+          "title": "Program v sále · přechod mezi bloky",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "11:05",
+          "title": "Text and cumulative learning · Chelsea Finn"
+        },
+        {
+          "start": "11:05",
+          "end": "11:30",
+          "title": "RSI-Bench · Darvin Yi"
+        },
+        {
+          "start": "11:30",
+          "end": "12:30",
+          "title": "Posters and demos I"
+        },
+        {
+          "start": "12:30",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:25",
+          "title": "Secure self-improving agents · Bo Li"
+        },
+        {
+          "start": "13:25",
+          "end": "13:40",
+          "title": "Oral talk · Environment-agent-user co-evolution"
+        },
+        {
+          "start": "13:40",
+          "end": "13:55",
+          "title": "Oral talk · Reinforcement learning with verifiable rewards"
+        },
+        {
+          "start": "13:55",
+          "end": "14:10",
+          "title": "Oral talk · Search pathology and automated discovery"
+        },
+        {
+          "start": "14:10",
+          "end": "14:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "14:30",
+          "end": "14:55",
+          "title": "Recursive self-improvement · Yuandong Tian"
+        },
+        {
+          "start": "14:55",
+          "end": "15:40",
+          "title": "Panel · Governance of meta-agents"
+        },
+        {
+          "start": "15:40",
+          "end": "16:40",
+          "title": "Posters and demos II"
+        },
+        {
+          "start": "16:40",
+          "end": "17:00",
+          "title": "Awards and closing · Christopher D. Manning"
+        }
+      ]
+    },
     "137516": {
       "location": "Sydney · Cockle Bay Room 2",
       "date": "2026-12-11",
@@ -192,6 +297,74 @@
           "start": "16:45",
           "end": "17:00",
           "title": "Closing and awards"
+        }
+      ]
+    },
+    "137528": {
+      "location": "Sydney · Hall 1",
+      "date": "2026-12-11",
+      "url": "https://opt-ml.org/schedule.html",
+      "items": [
+        {
+          "start": "08:45",
+          "end": "09:00",
+          "title": "Introduction · Frederik Kunstner"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Gradient descent · Jeremy Cohen"
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Contributed talks · Itay Lavie, Pranav Nair"
+        },
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Poster session I"
+        },
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Optimizing the optimizers · Madeleine Udell"
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Contributed talks · Param Mody, Joanna Marks"
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Muon preconditioning · Atish Agarwala"
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Contributed talks · Florian Hübler, Arman Lotfalikhani"
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Poster session II"
+        },
+        {
+          "start": "16:00",
+          "end": "16:30",
+          "title": "ScheduleFree+ · Aaron Defazio"
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Proximal diffusion models · Mateo Díaz"
         }
       ]
     },
