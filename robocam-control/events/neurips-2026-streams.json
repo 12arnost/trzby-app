@@ -3,7 +3,9 @@
   "event": "neurips-2026",
   "rooms": {
     "21": "Hall 1",
+    "22": "Cockle Bay Room 1",
     "24": "C2.5 - C2.6",
+    "26": "Cockle Bay Room 2",
     "29": "Hall 2",
     "33": "C3.3",
     "40": "C3.6",
@@ -15,7 +17,8 @@
     "50": "Grand Ballroom B1",
     "51": "C3.4 -  C3.5",
     "54": "Parkside 2",
-    "55": "Parkside 1"
+    "55": "Parkside 1",
+    "56": "C4.5"
   },
   "tracks": [
     {
