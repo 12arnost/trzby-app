@@ -19,12 +19,14 @@
         {
           "start": "10:00",
           "end": "11:30",
-          "title": "Poster session I"
+          "title": "Poster session I",
+          "isBreak": true
         },
         {
           "start": "11:30",
           "end": "13:00",
-          "title": "Poster session II"
+          "title": "Poster session II",
+          "isBreak": true
         },
         {
           "start": "13:00",
@@ -171,7 +173,8 @@
         {
           "start": "11:30",
           "end": "12:30",
-          "title": "Posters and demos I"
+          "title": "Posters and demos I",
+          "isBreak": true
         },
         {
           "start": "12:30",
@@ -218,7 +221,8 @@
         {
           "start": "15:40",
           "end": "16:40",
-          "title": "Posters and demos II"
+          "title": "Posters and demos II",
+          "isBreak": true
         },
         {
           "start": "16:40",
@@ -255,7 +259,8 @@
         {
           "start": "10:00",
           "end": "11:00",
-          "title": "Poster session I"
+          "title": "Poster session I",
+          "isBreak": true
         },
         {
           "start": "11:00",
@@ -286,7 +291,8 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "title": "Poster session II"
+          "title": "Poster session II",
+          "isBreak": true
         },
         {
           "start": "16:00",
@@ -323,7 +329,8 @@
         {
           "start": "10:00",
           "end": "11:00",
-          "title": "Poster session I"
+          "title": "Poster session I",
+          "isBreak": true
         },
         {
           "start": "11:00",
@@ -354,7 +361,8 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "title": "Poster session II"
+          "title": "Poster session II",
+          "isBreak": true
         },
         {
           "start": "16:00",
