@@ -1,6 +1,200 @@
 {
   "schemaVersion": 1,
   "blocks": {
+    "137485": {
+      "location": "Sydney · Hall 4",
+      "date": "2026-12-11",
+      "url": "https://neurreps.org/#schedule",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Brain dynamics and geometry · Smita Krishnaswamy"
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Graph foundation models · Michael Galkin"
+        },
+        {
+          "start": "10:00",
+          "end": "11:30",
+          "title": "Poster session I"
+        },
+        {
+          "start": "11:30",
+          "end": "13:00",
+          "title": "Poster session II"
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Objects in world models · Thomas Kipf"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Multi-agent RL and neural computation · Kanaka Rajan"
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Proceedings spotlight talks"
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Representational universals · Phillip Isola"
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Neural attractors during memory · Peng Yuan"
+        },
+        {
+          "start": "16:00",
+          "end": "16:30",
+          "title": "Panel · Topology, geometry and neuroscience"
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Extended abstract spotlight talks"
+        }
+      ]
+    },
+    "137504": {
+      "location": "Sydney · C4.2",
+      "date": "2026-12-11",
+      "url": "https://liuj-2023.github.io/EvoRobust-NeurIPS2026/#schedule",
+      "items": [
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Keynote · Yoshua Bengio"
+        },
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Invited talk · Lora Aroyo"
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Invited talk · David Wagner"
+        },
+        {
+          "start": "12:00",
+          "end": "12:30",
+          "title": "Invited talk · Hussein Abbass"
+        },
+        {
+          "start": "12:30",
+          "end": "13:00",
+          "title": "Invited talk · Frank Neumann"
+        },
+        {
+          "start": "13:00",
+          "end": "15:30",
+          "title": "EvoRobust break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Invited talk · Xin Yao"
+        },
+        {
+          "start": "16:00",
+          "end": "16:30",
+          "title": "Invited talk · Ismini Lourentzou"
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Panel discussion"
+        }
+      ]
+    },
+    "137516": {
+      "location": "Sydney · Cockle Bay Room 2",
+      "date": "2026-12-11",
+      "url": "https://www.climatechange.ai/events/neurips2026",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:30",
+          "title": "Registration"
+        },
+        {
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Introduction"
+        },
+        {
+          "start": "08:30",
+          "end": "09:15",
+          "title": "Keynote · Negin Nazarian"
+        },
+        {
+          "start": "09:15",
+          "end": "10:00",
+          "title": "Spotlight talks I"
+        },
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Poster session I"
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Panel · Innovation in climate AI"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:45",
+          "title": "Keynote · Michael Bewley"
+        },
+        {
+          "start": "13:45",
+          "end": "14:45",
+          "title": "Spotlight talks II"
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Sponsor talk · Gigaton"
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Poster session II"
+        },
+        {
+          "start": "16:00",
+          "end": "16:45",
+          "title": "Keynote · June Lukuyu"
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing and awards"
+        }
+      ]
+    },
     "180223": {
       "location": "Sydney · Pyrmont Theatre",
       "date": "2026-12-06",
