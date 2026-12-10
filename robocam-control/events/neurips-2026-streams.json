@@ -2,14 +2,16 @@
   "schemaVersion": 1,
   "event": "neurips-2026",
   "rooms": {
+    "21": "Hall 1",
     "24": "C2.5 - C2.6",
+    "29": "Hall 2",
     "33": "C3.3",
     "40": "C3.6",
-    "42": "Darling Harbour Theatre",
+    "42": "Hall 3",
     "43": "C2.2 - C2.3",
     "44": "Grand Ballroom B2 - B3",
     "48": "C3.2",
-    "49": "Pyrmont Theatre",
+    "49": "Hall 4",
     "50": "Grand Ballroom B1",
     "51": "C3.4 -  C3.5",
     "54": "Parkside 2",
@@ -464,6 +466,18 @@
       "room": "C4.2",
       "streamId": "39098721",
       "start": "2026-12-11T04:30:00.000Z",
+      "end": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "room": "Darling Harbour Theatre",
+      "streamId": "39098713",
+      "start": "2026-12-10T22:00:00.000Z",
+      "end": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "room": "Pyrmont Theatre",
+      "streamId": "39098714",
+      "start": "2026-12-10T21:45:00.000Z",
       "end": "2026-12-11T06:00:00.000Z"
     }
   ]
