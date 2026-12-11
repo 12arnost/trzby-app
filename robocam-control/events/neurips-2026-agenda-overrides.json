@@ -4802,6 +4802,2509 @@
         }
       ]
     },
+    "137557": {
+      "location": "Atlanta · C102 (Aud)",
+      "date": "2026-12-13",
+      "url": "https://projectnanda.org/workshops/neurips26/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:15",
+          "title": "Opening · Risto Miikkulainen, Pradyumna Chari — The Major Transition to Networked Agents",
+          "isBreak": false
+        },
+        {
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Contributed Talk 1 · Kavana Venkatesh, Jiaming Cui — Why More Agents Do Not Always Help: Empirical Power Laws of Coordination in LLM Agent Societies",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "08:45",
+          "title": "Contributed Talk 2 — Proxifield: Decentralized Multi-Agent Communication through Semantic Proximity",
+          "isBreak": false
+        },
+        {
+          "start": "08:45",
+          "end": "09:00",
+          "title": "Contributed Talk 3 · Bufan Gao, James Evans, Xuechunzi Bai — Cooperative Agents Specialize More but Explore Less",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee & Poster Session I",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:15",
+          "title": "Keynote · Babak Hodjat — Democratizing the Creation of an Open Web-based Internet of Agents",
+          "isBreak": false
+        },
+        {
+          "start": "10:15",
+          "end": "10:45",
+          "title": "Invited Talk · Bryan Wilder — Beliefs, behavior, and cooperation in language models",
+          "isBreak": false
+        },
+        {
+          "start": "10:45",
+          "end": "11:15",
+          "title": "Invited Talk · Manling Li — TBC",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "12:00",
+          "title": "Hands-on Session — Demo: Constructing an agent for the Open Agentic Web",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch (included)",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:45",
+          "title": "Keynote · Ramesh Raskar — Billions of Personal Agents vs. AGI: Which Future Wins?",
+          "isBreak": false
+        },
+        {
+          "start": "13:45",
+          "end": "14:15",
+          "title": "Invited Talk · Milind Tambe — Agentic AI for Global Social Impact: Towards Solving the Deployment Bottleneck",
+          "isBreak": false
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Invited Talk · Gagan Bansal — Societies of Agents: Markets, Manipulation, and the Security of the Agentic Web",
+          "isBreak": false
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Contributed Talk 4 · Yujiao Chen, Jean Farmer — Validating Group-Conditioned Behavior in LLM Agent Networks: Separating Group History from Cues and Reputation",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:15",
+          "title": "Contributed Talk 5 · Haochuan Wang — Advertising to Agents: Measuring Description-Framing Bias in LLM Tool Selection",
+          "isBreak": false
+        },
+        {
+          "start": "15:15",
+          "end": "15:30",
+          "title": "Contributed Talk 6 — SoK: The Economics of Trustworthy Agentic Commerce—Information, Incentives, and Interoperability across Web2 and Web3",
+          "isBreak": false
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Coffee & Poster Session II",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:45",
+          "title": "Panel — What Is the Unit of Intelligence?",
+          "isBreak": false
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing · Risto Miikkulainen, Pradyumna Chari",
+          "isBreak": false
+        }
+      ]
+    },
+    "137558": {
+      "location": "Atlanta · C111-112",
+      "date": "2026-12-13",
+      "url": "https://mlxor-2026.github.io/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:20",
+          "title": "Morning Coffee (and Poster Setup)",
+          "isBreak": true
+        },
+        {
+          "start": "08:20",
+          "end": "08:30",
+          "title": "Introduction and Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Keynote Talk 1: LLMs and Operations Research: A Two-Way Transformation · Speaker: David Simchi-Levi (MIT / Purdue)",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Poster Session 1 (Paper ID 2-118)",
+          "isBreak": true
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Coffee Break (and Poster Setup)",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Keynote Talk 2: Estimating the Value of Personalization · Speaker: Emma Brunskill (Stanford)",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "11:45",
+          "title": "Panel Discussion 1: Research directions, practices and impacts in MLxORModerator: Enlu Zhou (Georgia Tech)Panel · s: Milind Tambe (Harvard), Katya Scheinberg (Georgia…",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:45",
+          "title": "Lunch Break (and Poster Setup)",
+          "isBreak": true
+        },
+        {
+          "start": "12:45",
+          "end": "13:45",
+          "title": "Poster Session 2 (Paper ID 119-202)",
+          "isBreak": true
+        },
+        {
+          "start": "13:45",
+          "end": "14:15",
+          "title": "Keynote Talk 3: How Do You Grade an AI Scientist? Agent Evaluation from Adaptive Experiments · Speaker: Nathan Kallus (Netflix / Cornell)",
+          "isBreak": false
+        },
+        {
+          "start": "14:15",
+          "end": "14:25",
+          "title": "Paper Award: The Risks and Rewards of User Expressiveness in Revenue-Driven Recommendation Rigel Galgana, Yeganeh Alimohammadi, Negin Golrezaei",
+          "isBreak": false
+        },
+        {
+          "start": "14:25",
+          "end": "14:35",
+          "title": "Paper Award: Cost-Aware Multi-LLM Aggregation under Hierarchical Pitman–Yor Dependence Jingkai Huang, Will Ma, Zhengyuan Zhou",
+          "isBreak": false
+        },
+        {
+          "start": "14:35",
+          "end": "14:45",
+          "title": "Paper Award: Hindsight Is 20/20: Making Regret Meaningful in Decision-Focused Learning Shammas Ahmed, Vishal Gupta",
+          "isBreak": false
+        },
+        {
+          "start": "14:45",
+          "end": "15:15",
+          "title": "Coffee Break (and Poster Setup)",
+          "isBreak": true
+        },
+        {
+          "start": "15:15",
+          "end": "16:15",
+          "title": "Poster Session 3 (Paper ID 203-297)",
+          "isBreak": true
+        },
+        {
+          "start": "16:15",
+          "end": "17:00",
+          "title": "Panel Discussion 2: The future of OR in the AI era ·",
+          "isBreak": false
+        }
+      ]
+    },
+    "137559": {
+      "location": "Atlanta · Hall C3",
+      "date": "2026-12-12",
+      "url": "https://mathai-2026.github.io/schedule/",
+      "items": [
+        {
+          "start": "08:25",
+          "end": "08:30",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited Talk: Kevin Ellis (Cornell)Equation Discovery, from and by Neural Nets",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited Talk: Nanyun Peng (Google & UCLA)LEAP: Scaling Agentic Formal Math from IMO to Weil Conjectures",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited Talk: Jeremy Avigad (CMU)The Future of Mathematics",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "11:00",
+          "title": "Poster Session 1",
+          "isBreak": true
+        },
+        {
+          "start": "11:00",
+          "end": "11:15",
+          "title": "Contributed Talk 1: Niket PatelLearning to Discover Interesting Mathematics",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "11:30",
+          "title": "Contributed Talk 2: Jorge PocoWhat Has Actually Been Proved? Auditable Paper-to-Lean Alignment with LeanTrail",
+          "isBreak": false
+        },
+        {
+          "start": "11:30",
+          "end": "11:45",
+          "title": "Contributed Talk 3: Frederick RajasekaranA Guard-Aware Junk-Value Linter for Lean 4: Auditing Formal Benchmarks and Improving Autoformalization",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:00",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Panel Discussion (hybrid): The Mathematician and the Machine: Doing Mathematics in the AI EraPanel · ists: Josh Tenenbaum (MIT, in person), Timothy Gowers (Cambridge,…",
+          "isBreak": false
+        },
+        {
+          "start": "13:00",
+          "end": "14:15",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "14:15",
+          "end": "15:15",
+          "title": "Poster Session 2",
+          "isBreak": true
+        },
+        {
+          "start": "15:15",
+          "end": "15:30",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:30",
+          "title": "Panel Discussion: Beyond Mathematics: How Far Can Verifiable Reasoning Reach in the Real World?Panel · ists: Nada Amin (Harvard), Xujie Si (University of Toronto), Vijay…",
+          "isBreak": false
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Invited Talk: Vijay Ganesh (Georgia Tech)AIProver: Autoformalization and Proof Synthesis for Research Mathematics",
+          "isBreak": false
+        }
+      ]
+    },
+    "137560": {
+      "location": "Atlanta · C201",
+      "date": "2026-12-12",
+      "url": "https://aiscik.github.io/schedule/",
+      "items": [
+        {
+          "start": "08:45",
+          "end": "09:00",
+          "title": "Opening",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited Talk 1: The (scientific) revolution will not be automated",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:45",
+          "title": "Panel Discussion 1: The language of AI safety for science",
+          "isBreak": false
+        },
+        {
+          "start": "10:45",
+          "end": "12:00",
+          "title": "Poster Session",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:45",
+          "title": "Debate: Is human science dead?",
+          "isBreak": false
+        },
+        {
+          "start": "14:45",
+          "end": "15:15",
+          "title": "Invited Talk 2: Notes from Letting Agents Do Science",
+          "isBreak": false
+        },
+        {
+          "start": "15:15",
+          "end": "15:45",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:45",
+          "end": "17:00",
+          "title": "Panel Discussion 2: Scientists in the loop + research scaffolding",
+          "isBreak": false
+        }
+      ]
+    },
+    "137561": {
+      "location": "Atlanta · C102 (Aud)",
+      "date": "2026-12-12",
+      "url": "https://econml26-workshop.github.io/",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:15",
+          "title": "Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:15",
+          "end": "09:45",
+          "title": "Keynote · Haifeng Xu · When Do Prophets Profit in Prediction Markets?",
+          "isBreak": false
+        },
+        {
+          "start": "09:45",
+          "end": "10:15",
+          "title": "Keynote · Nikhil Garg · Algorithmic Homogeneity and What to Do About It (in the Wild)",
+          "isBreak": false
+        },
+        {
+          "start": "10:15",
+          "end": "10:27",
+          "title": "Contributed talk · Statistical and Online Learning with Improving Agents",
+          "isBreak": false
+        },
+        {
+          "start": "10:27",
+          "end": "10:40",
+          "title": "Contributed talk · Is Anyone There to Get Paid? Self-Beliefs and Incentives for AI Systems",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "11:00",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Poster session · Accepted papers",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Keynote · Yiling Chen · Peer-Predictive Self-Training for Language Model Reasoning",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:15",
+          "title": "Contributed talk · Delegating Authorization to Misaligned Agents: Coalitional Alignment and Safe Control",
+          "isBreak": false
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Keynote · Sarah Cen · AI Supply Chain: The Interconnected Network of AI Dependencies",
+          "isBreak": false
+        },
+        {
+          "start": "14:45",
+          "end": "15:30",
+          "title": "Graduation spotlights",
+          "isBreak": false
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:30",
+          "title": "Keynote · Rediet Abebe · The Word Is Mightier than the Click: Mechanism Design from Spoken Preference",
+          "isBreak": false
+        },
+        {
+          "start": "16:30",
+          "end": "16:42",
+          "title": "Contributed talk · Detectable Evaluation Undermines Quality Provision in Inference Markets",
+          "isBreak": false
+        },
+        {
+          "start": "16:42",
+          "end": "16:55",
+          "title": "Contributed talk · Misspecified Estimate-then-Optimize Leads to Supra-Competitive Prices",
+          "isBreak": false
+        },
+        {
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Concluding remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137562": {
+      "location": "Atlanta · C113-114",
+      "date": "2026-12-12",
+      "url": "https://vericodegen.github.io/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:05",
+          "title": "Opening",
+          "isBreak": false
+        },
+        {
+          "start": "08:05",
+          "end": "09:20",
+          "title": "Awards & Orals",
+          "isBreak": false
+        },
+        {
+          "start": "09:20",
+          "end": "10:00",
+          "title": "Invited Talk 1: Leonardo de Moura",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:40",
+          "title": "Invited Talk 2: Shan Lu",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "11:20",
+          "title": "Invited Talk 3: Baishakhi Ray",
+          "isBreak": false
+        },
+        {
+          "start": "11:20",
+          "end": "12:20",
+          "title": "Sponsors' Talks: Mark Hermeling (AdaCore); Soonho Kong, Yaroslav Kharkov (Amazon); Sushant Dinesh (Aretta.AI); Sanjay Ganapathy Subramaniam (Pramaana Labs); Ferenc…",
+          "isBreak": false
+        },
+        {
+          "start": "12:20",
+          "end": "14:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:40",
+          "title": "Invited Talk 4: Vijay Ganesh",
+          "isBreak": false
+        },
+        {
+          "start": "14:40",
+          "end": "15:40",
+          "title": "Panel: Ralph Abboud, Sushant Dinesh, Emily First, Vijay Ganesh, Mark Hermeling, Ferenc Huszar, Soonho Kong, Patrick Li, Shubho Sengupta, Patrick Shafto, Sanjay…",
+          "isBreak": false
+        },
+        {
+          "start": "15:40",
+          "end": "16:20",
+          "title": "Invited Talk 5: Emily First",
+          "isBreak": false
+        },
+        {
+          "start": "16:20",
+          "end": "17:00",
+          "title": "Invited Talk 6: Dawn Song",
+          "isBreak": false
+        }
+      ]
+    },
+    "137563": {
+      "location": "Atlanta · C211-213",
+      "date": "2026-12-13",
+      "url": "https://babyvlm.github.io/#schedule",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:10",
+          "end": "09:45",
+          "title": "Invited talk · Brenden Lake",
+          "isBreak": false
+        },
+        {
+          "start": "09:45",
+          "end": "10:20",
+          "title": "Invited talk · Hadas Raviv & Uri Hasson",
+          "isBreak": false
+        },
+        {
+          "start": "10:20",
+          "end": "10:40",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:40",
+          "end": "11:10",
+          "title": "Oral Highlights 1",
+          "isBreak": false
+        },
+        {
+          "start": "11:10",
+          "end": "11:45",
+          "title": "Invited talk · Michael C. Frank",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "14:00",
+          "title": "Poster Session & Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Oral Highlights 2",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:05",
+          "title": "Invited talk · Joungbin An & Kristen Grauman",
+          "isBreak": false
+        },
+        {
+          "start": "15:05",
+          "end": "15:25",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:25",
+          "end": "16:00",
+          "title": "Invited talk · Emmanuel Dupoux",
+          "isBreak": false
+        },
+        {
+          "start": "16:00",
+          "end": "16:35",
+          "title": "BabyVLM Challenge Kickoff & Tutorial",
+          "isBreak": false
+        },
+        {
+          "start": "16:35",
+          "end": "16:45",
+          "title": "Paper Awards & Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137564": {
+      "location": "Atlanta · C111-112",
+      "date": "2026-12-12",
+      "url": "https://aim-neurips26.github.io/",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:05",
+          "title": "Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:05",
+          "end": "09:20",
+          "title": "MELBA journal introduction - Mert Sabuncu",
+          "isBreak": false
+        },
+        {
+          "start": "09:20",
+          "end": "10:00",
+          "title": "Invited Talk 1 - Adrian V. Dalca",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Oral Session I - Multimodal and tool-using agents (2 × 15 min)",
+          "isBreak": false
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Coffee break · poster setup",
+          "isBreak": true
+        },
+        {
+          "start": "11:00",
+          "end": "11:40",
+          "title": "Invited Talk 2 - Hanchen Wang: Good and Bad Bets for LLMs Doing Science",
+          "isBreak": false
+        },
+        {
+          "start": "11:40",
+          "end": "12:10",
+          "title": "Oral Session II - Reliability and failure analysis (2 × 15 min)",
+          "isBreak": false
+        },
+        {
+          "start": "12:10",
+          "end": "12:30",
+          "title": "Poster lightning round - 9 posters × 2 min",
+          "isBreak": false
+        },
+        {
+          "start": "12:30",
+          "end": "14:00",
+          "title": "Lunch and poster session - all 13 accepted papers",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:40",
+          "title": "Invited Talk 3 - Michael Moor: Towards Reliable Multimodal Agents in Medicine",
+          "isBreak": false
+        },
+        {
+          "start": "14:40",
+          "end": "15:20",
+          "title": "Invited Talk 4 - Johannes C. Paetzold: Reasoning in (Medical) Vision Language Models and Agentic Research",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:40",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:40",
+          "end": "16:20",
+          "title": "Invited Talk 5 - Judy Wawira Gichoya",
+          "isBreak": false
+        },
+        {
+          "start": "16:20",
+          "end": "16:30",
+          "title": "Closing remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137565": {
+      "location": "Atlanta · C101 (Aud)",
+      "date": "2026-12-13",
+      "url": "https://med-reasoner.github.io/neurips2026/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:05",
+          "title": "OpeningFraming the open problems (organizer intro)",
+          "isBreak": false
+        },
+        {
+          "start": "08:05",
+          "end": "08:45",
+          "title": "Invited Talk 1 Jason Fries, PhD Stanford University",
+          "isBreak": false
+        },
+        {
+          "start": "08:45",
+          "end": "09:25",
+          "title": "Invited Talk 2 Anil Palepu, PhD Google Research",
+          "isBreak": false
+        },
+        {
+          "start": "09:25",
+          "end": "09:45",
+          "title": "☕ Coffee BreakInformal discussion and networking",
+          "isBreak": true
+        },
+        {
+          "start": "09:45",
+          "end": "10:25",
+          "title": "Invited Talk 3 Shalmali Joshi, PhD Columbia University",
+          "isBreak": false
+        },
+        {
+          "start": "10:25",
+          "end": "11:05",
+          "title": "Invited Talk 4 Michael Moor, PhD ETH Zurich",
+          "isBreak": false
+        },
+        {
+          "start": "11:05",
+          "end": "11:17",
+          "title": "Aggregate Accuracy Hides Diagnosis-Specific Failure in Medical Vision–Language Models",
+          "isBreak": false
+        },
+        {
+          "start": "11:17",
+          "end": "11:29",
+          "title": "Auditing Reasoning Signals in Black-Box Medical VLMs: What to Perturb and What to Ignore",
+          "isBreak": false
+        },
+        {
+          "start": "11:29",
+          "end": "11:41",
+          "title": "Rejected When Asked, Followed When Assumed: False Presuppositions in Medical Vision-Language Models",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:30",
+          "title": "🍽️ Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:10",
+          "title": "Invited Talk 5 Sam Schmidgall Johns Hopkins University",
+          "isBreak": false
+        },
+        {
+          "start": "13:10",
+          "end": "13:50",
+          "title": "Invited Talk 6 Ashutosh Joshi, PhD Principal Scientist · Amazon Health Services",
+          "isBreak": false
+        },
+        {
+          "start": "13:50",
+          "end": "14:02",
+          "title": "What Remains After Retraction? Evidence Withdrawal in Medical VLMs",
+          "isBreak": false
+        },
+        {
+          "start": "14:02",
+          "end": "14:14",
+          "title": "What Raises Medical VQA Accuracy? An Attribution Audit of Multi-VLM Systems",
+          "isBreak": false
+        },
+        {
+          "start": "14:14",
+          "end": "14:26",
+          "title": "A Deterministic Evidence Layer for Vision-Language Autism Screening from Naturalistic Home Video",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:30",
+          "title": "☕ Coffee + Poster SessionHall C1. Informal discussion and networking. All accepted papers.",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:30",
+          "title": "🎙️ Panel + Audience Debate \"What does it mean to evaluate reasoning, and what should the community standardize?\" Moderated by Anas Zafar Will Kimbrough, Monica…",
+          "isBreak": false
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Best Paper Awards and Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137566": {
+      "location": "Atlanta · C206",
+      "date": "2026-12-12",
+      "url": "https://satquml.github.io/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Introduction and Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:10",
+          "end": "08:40",
+          "title": "Keynote Talk 1: Samuel Yen-Chi Chen, Wells Fargo",
+          "isBreak": false
+        },
+        {
+          "start": "08:40",
+          "end": "08:45",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "08:45",
+          "end": "09:15",
+          "title": "Keynote Talk 2: Muhammad Usman, Monash University, Australia",
+          "isBreak": false
+        },
+        {
+          "start": "09:15",
+          "end": "09:20",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:20",
+          "end": "09:50",
+          "title": "Keynote Talk 3: Swaroop Ghosh, Pennsylvania State University",
+          "isBreak": false
+        },
+        {
+          "start": "09:50",
+          "end": "10:05",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:05",
+          "end": "10:15",
+          "title": "What does it cost to trust a quantum model? Shot-priced certification for hybrid QML Pavel Sulimov (Zurich University of Applied Sciences), Claude Lehmann (Zurich…",
+          "isBreak": false
+        },
+        {
+          "start": "10:15",
+          "end": "10:25",
+          "title": "QCBA: Quantum Coalescence Backdoor Attack against Quantum Convolutional Neural Networks Junrui Zhang (Old Dominion University), Zemin Chen (Old Dominion University),…",
+          "isBreak": false
+        },
+        {
+          "start": "10:25",
+          "end": "10:35",
+          "title": "Responsible Quantum Adoption in Distributed Human-AI Systems: A Role-Separated Benchmark Luyao Zhang (Duke Kunshan University)",
+          "isBreak": false
+        },
+        {
+          "start": "10:35",
+          "end": "10:40",
+          "title": "QAELL: Toward Quantum-Assisted Energy-Landscape Learning for Anomaly Detection Jingjing Wang (Beijing QBoson Quantum Technology Co., Ltd.), Chang Wu (Beijing QBoson…",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "10:45",
+          "title": "What It Costs to Copy a Hybrid Quantum Head Samanyu Goyal (California High School)",
+          "isBreak": false
+        },
+        {
+          "start": "10:45",
+          "end": "10:50",
+          "title": "Error mitigation and fidelity certification share a fixed point Aarush Pandey (Indian Institute of Technology Delhi), Inderpreet Kaur (Indian Institute of Technology…",
+          "isBreak": false
+        },
+        {
+          "start": "10:50",
+          "end": "10:55",
+          "title": "Trustworthy Machine Learning in the Real-Time Decoding Loop Krishna Harish (Houston Community College), Ishant Ghimiray (Columbus State University)",
+          "isBreak": false
+        },
+        {
+          "start": "10:55",
+          "end": "11:00",
+          "title": "CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research Nico Pelleriti (Technical University Berlin; Zuse Institute Berlin), Nicolai Kraus (Ruhr University…",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Panel Discussion: Secure and Trustworthy QML",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "title": "Lunch and Poster Session All accepted papers will be presented as posters for extended discussion and Q&A.",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Keynote Talk 4: Juan Cruz-Benito, IBM Quantum and IBM Research",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "14:35",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "14:35",
+          "end": "15:05",
+          "title": "Keynote Talk 5: Soohyun Park, Sookmyung Women's University",
+          "isBreak": false
+        },
+        {
+          "start": "15:05",
+          "end": "15:10",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "When Normalization Selects the Sign: Auditing Robustness Ablations in Quantum Attention Owen Friedewald (University of Missouri), Srikar Alla (University of Missouri),…",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:30",
+          "title": "CRAE-GUARD: Clean-Referenced Absolute Evidence for Sampling-Robust Quantum Backdoor Detection Zemin Chen (Old Dominion University), Yao Wang (Old Dominion University),…",
+          "isBreak": false
+        },
+        {
+          "start": "15:30",
+          "end": "15:40",
+          "title": "Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks Pablo Rivas (Marist University)",
+          "isBreak": false
+        },
+        {
+          "start": "15:40",
+          "end": "15:50",
+          "title": "Where Quantum Fourier Sampling Stops Short: A Three-Gate Audit Protocol for Delay-PUF Security Models Owen Friedewald (University of Missouri), Ali Shiri Sichani…",
+          "isBreak": false
+        },
+        {
+          "start": "15:50",
+          "end": "15:55",
+          "title": "Adaptive-Shot Hybrid Quantum Anomaly Detection for Tactile Internet Security: Reliability-Aware Measurement Allocation Under Resource Constraints Mubassir Serneabat…",
+          "isBreak": false
+        },
+        {
+          "start": "15:55",
+          "end": "16:00",
+          "title": "Linter-Guided Repair of Quantum Code Smells Greta Dolcetti (Ca' Foscari University of Venice), Giulio Zizzo (IBM Research), Liubov Nedoshivina (IBM Research), Juan…",
+          "isBreak": false
+        },
+        {
+          "start": "16:00",
+          "end": "16:05",
+          "title": "Four Forks: Evaluation Choices Decide the Conclusion in Meta-Learned Initialization for Variational Quantum Algorithms Junyong Lee (Yonsei University), Seokhyeon Son…",
+          "isBreak": false
+        },
+        {
+          "start": "16:05",
+          "end": "16:10",
+          "title": "Trustworthy Evaluation of Quantum Message Passing: Isolating Circuit Contributions in Traffic Forecasting Firas Elhag (University of Tennessee at Chattanooga), Tam Bang…",
+          "isBreak": false
+        },
+        {
+          "start": "16:10",
+          "end": "16:15",
+          "title": "When Error Mitigation Makes Things Worse: Budget-Aware Evaluation, Extrapolation Failure, and the Calibration Trust Boundary Guilin Zhang (Workday AI Research), Kai…",
+          "isBreak": false
+        },
+        {
+          "start": "16:15",
+          "end": "16:30",
+          "title": "Awards and Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137567": {
+      "location": "Atlanta · Hall C3",
+      "date": "2026-12-13",
+      "url": "https://ttcl-agents.github.io/",
+      "items": [
+        {
+          "start": "08:30",
+          "end": "08:45",
+          "title": "Welcome & Opening",
+          "isBreak": false
+        },
+        {
+          "start": "08:45",
+          "end": "09:15",
+          "title": "Invited Talk — Christopher MacLellanA Rational Approach to Test-Time Continual Learning",
+          "isBreak": false
+        },
+        {
+          "start": "09:15",
+          "end": "09:45",
+          "title": "Poster Session & Coffee A (Hall C1)",
+          "isBreak": true
+        },
+        {
+          "start": "09:45",
+          "end": "10:15",
+          "title": "Invited Talk — Manling LiRSI for Embodied Agents",
+          "isBreak": false
+        },
+        {
+          "start": "10:15",
+          "end": "10:45",
+          "title": "Invited Talk — Zsolt KiraContinual Learning in a Frontier World: What, When, and How to Consolidate",
+          "isBreak": false
+        },
+        {
+          "start": "10:45",
+          "end": "11:15",
+          "title": "Invited Talk — Yu-Xiang WangRecursive Self-Improvement on the Job",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "11:45",
+          "title": "Invited Talk — Kelsey AllenData efficient learning via tool creation in agentic LLMs",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:00",
+          "title": "Networking",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited Talk — Cansu SancaktarIntrinsically Motivated Open-Ended Learning",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited Talk — Haoquan FangBuilding Open Science Robotics Foundation Models for Real-World Deployment",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "14:50",
+          "title": "Paper Award Presentation — Best Paper: G-Zero",
+          "isBreak": false
+        },
+        {
+          "start": "14:50",
+          "end": "15:10",
+          "title": "Paper Award Presentation — Runner-up: AgentCL",
+          "isBreak": false
+        },
+        {
+          "start": "15:10",
+          "end": "15:30",
+          "title": "Paper Award Presentation — Runner-up: Self-Evolving Agents",
+          "isBreak": false
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Poster Session & Coffee B (Hall C1)",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:45",
+          "title": "Networking",
+          "isBreak": true
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing",
+          "isBreak": false
+        }
+      ]
+    },
+    "137568": {
+      "location": "Atlanta · C202-C204",
+      "date": "2026-12-13",
+      "url": "https://physworld-org.github.io/physworld.github.io/",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "10:10",
+          "title": "nuReasoning Challenge Planning and reasoning for end-to-end autonomous driving · Q&A 10:00–10:10",
+          "isBreak": false
+        },
+        {
+          "start": "10:10",
+          "end": "11:10",
+          "title": "William T. Freeman (Bill) Invited talk · Massachusetts Institute of Technology · Q&A 11:00–11:10",
+          "isBreak": false
+        },
+        {
+          "start": "11:10",
+          "end": "12:10",
+          "title": "Noah Snavely Invited talk · Cornell University / Cornell Tech / Google DeepMind · Q&A 12:00–12:10",
+          "isBreak": false
+        },
+        {
+          "start": "12:10",
+          "end": "13:10",
+          "title": "Poster Session 12:10–13:00 in Hall C1 (boards A602–A616 and A702–A716) · 13:00–13:10 return to C202–C204 View poster assignments",
+          "isBreak": true
+        },
+        {
+          "start": "13:10",
+          "end": "14:10",
+          "title": "Chelsea Finn Invited talk · Stanford University · Q&A 14:00–14:10",
+          "isBreak": false
+        },
+        {
+          "start": "14:10",
+          "end": "15:10",
+          "title": "Anima Anandkumar Invited talk · Caltech · Q&A 15:00–15:10",
+          "isBreak": false
+        },
+        {
+          "start": "15:10",
+          "end": "16:00",
+          "title": "Award Winners Announcement",
+          "isBreak": false
+        }
+      ]
+    },
+    "137570": {
+      "location": "Atlanta · C205",
+      "date": "2026-12-13",
+      "url": "https://social-llm-workshop.github.io/",
+      "items": [
+        {
+          "start": "13:00",
+          "end": "13:10",
+          "title": "Opening",
+          "isBreak": false
+        },
+        {
+          "start": "13:10",
+          "end": "13:15",
+          "title": "Calibrated but Autonomous: Inference-Time Bayesian Logit Correction for LLM Social Simulations · Ruggero Marino Lazzaroni",
+          "isBreak": false
+        },
+        {
+          "start": "13:15",
+          "end": "13:20",
+          "title": "Perceiving Creativity in the Age of AI: How Labels, Beliefs, and Familiarity Shape Evaluations of AI-Generated and Human-Created Art · Daniel Koo",
+          "isBreak": false
+        },
+        {
+          "start": "13:20",
+          "end": "13:25",
+          "title": "Reconstructing Gender Values from Film: Digital Twins of Fictional Characters as Surveyable Agents · Vivienne Bihe Chi",
+          "isBreak": false
+        },
+        {
+          "start": "13:25",
+          "end": "13:30",
+          "title": "SocialPulse: An Open-Source Subreddit Sensemaking Toolkit · Xiangjue Dong",
+          "isBreak": false
+        },
+        {
+          "start": "13:30",
+          "end": "13:35",
+          "title": "LLMs with Personalities in Multi-issue Negotiation Games · Sean Noh",
+          "isBreak": false
+        },
+        {
+          "start": "13:35",
+          "end": "13:40",
+          "title": "Multimodal Large Language Models as Synthetic Participants in Video-Based Studies: An Evaluation · Xinyi Zhou",
+          "isBreak": false
+        },
+        {
+          "start": "13:40",
+          "end": "14:20",
+          "title": "Keynote Talk 1 (Dr. Maarten Sap)",
+          "isBreak": false
+        },
+        {
+          "start": "14:20",
+          "end": "14:40",
+          "title": "Coffee Break, Networking, Poster Discussion",
+          "isBreak": true
+        },
+        {
+          "start": "14:40",
+          "end": "15:20",
+          "title": "Keynote Talk 2 (Dr. Zhijing Jin)",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:40",
+          "title": "Auditing Support Strategies in LLMs Through Grounded Multi-Turn Social Simulation · Andrew Aquilina",
+          "isBreak": false
+        },
+        {
+          "start": "15:40",
+          "end": "16:00",
+          "title": "Deliberation Structure as Social Bias: How Agent Topology Amplifies Intersectional Discrimination in Multi-Agent Credit Decisions · Tanav Singh Bajaj",
+          "isBreak": false
+        },
+        {
+          "start": "16:00",
+          "end": "16:20",
+          "title": "Patterns of Persuasion Through the Lens of Theory of Mind: Value Alignment Analysis in Online Deliberation · Afra Mashhadi",
+          "isBreak": false
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Research Discussion",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137571": {
+      "location": "Atlanta · C105-C106",
+      "date": "2026-12-13",
+      "url": "https://neurips2026haic.com/#program",
+      "items": [
+        {
+          "start": "08:45",
+          "end": "09:00",
+          "title": "Opening remarks · Dylan Asmar",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited talk · AI Alignment for the Many Worlds We Live and Act In",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited talk · The Paradox of Automation: Lessons from Engineering Mishaps for Human-AI Teams",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Invited talk · Human-Agent Interaction: more is less, and less is more",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "11:15",
+          "title": "Spotlight talk · What Capacity Must Humans Retain in Human-Agent Teams? · Vijayasree Nadella",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "11:30",
+          "title": "Spotlight talk · ALIGN: Auditing Language-Model Intergroup Guard Neutrality · Doelle Bhattacharya",
+          "isBreak": false
+        },
+        {
+          "start": "11:30",
+          "end": "11:45",
+          "title": "Spotlight talk · Bounded Reasoning: Cognitive Hierarchy in Human-versus-AI Cyber Defense · Narayan Mandayam, Sheng Wei, Zahra Aref",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:00",
+          "title": "Spotlight talk · Passing the Benchmark, Failing the Patient: A Reproducible Validity Audit of Healthcare Agentic AI Evaluations · Yuvanguru Balagurumoorthy",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "title": "Lunch break & poster session",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk · Teaming Without Capitulation: Measuring Whether Humans and Agents Co-Evolve or Just Give In",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Invited talk · From Individual Execution to Collective Capability: How Teams Co-Evolve Coordination Practices with Agentic AI",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Afternoon break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:30",
+          "title": "Panel · Building Effective Human-Assistant Teams · Amelia Hardy, Renyuan Xu, Dakuo Wang",
+          "isBreak": false
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Closing remarks and informal discussion · Ahmad Rushdi",
+          "isBreak": false
+        }
+      ]
+    },
+    "137572": {
+      "location": "Atlanta · C105-C106",
+      "date": "2026-12-12",
+      "url": "https://longcontextfm.github.io/schedule/",
+      "items": [
+        {
+          "start": "09:15",
+          "end": "09:30",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited Talk 1 · Ali Hatamizadeh, NVIDIA",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited Talk 2 · Joungbin An, UT Austin",
+          "isBreak": false
+        },
+        {
+          "start": "10:30",
+          "end": "11:30",
+          "title": "Poster Session 1",
+          "isBreak": true
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Invited Talk 3 · Dan Fu, UCSD & Together AI",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch Break and Poster Setup",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited Talk 4 · Xi Ye, University of Alberta",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Panel Discussion What are the open challenges of long-context foundation models in agentic tasks? Panel · ists Jiayuan Mao (UPenn & Amazon FAR) Ali Hatamizadeh (NVIDIA)…",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:30",
+          "title": "Poster Session 2",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "15:35",
+          "title": "Coffee Break and Oral Presentation Setup",
+          "isBreak": true
+        },
+        {
+          "start": "15:35",
+          "end": "16:50",
+          "title": "Oral Session of Contributed Talks Five talks highlighting interdisciplinary applications (10 + 5 minutes each). LensVLM: Selective Context Expansion for Compressed…",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Best Paper Award & Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137573": {
+      "location": "Atlanta · C208-C209",
+      "date": "2026-12-12",
+      "url": "https://wmhs-neurips.github.io/WMHS/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:10",
+          "end": "08:35",
+          "title": "Towards Population-Scale Patient World Models: Lessons from Foresight-England",
+          "isBreak": false
+        },
+        {
+          "start": "08:35",
+          "end": "09:00",
+          "title": "Causal analysis of documents",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "09:50",
+          "title": "Are Joint-Embedding Predictive Objectives Effective for Longitudinal EHRs?Ashvin Gupta, Brendan Clifford Delaney, Alessandra Russo · Submission #40",
+          "isBreak": false
+        },
+        {
+          "start": "09:50",
+          "end": "10:10",
+          "title": "Beyond Low Error: Lessons from Tumor Growth SimulationMichał Zmysłowski, Abby Turner, Artur Dubrawski · Submission #86",
+          "isBreak": false
+        },
+        {
+          "start": "10:10",
+          "end": "10:30",
+          "title": "Does Your Trial Simulator Know What the Drug Does? An Intervention-Blind Test of Interventional Validity on 7,207 Registered TrialsAlicem Koyun · Submission #42",
+          "isBreak": false
+        },
+        {
+          "start": "10:30",
+          "end": "10:55",
+          "title": "Rehearsing the trial before we run it: what world models need to earn a place in drug development decisions",
+          "isBreak": false
+        },
+        {
+          "start": "10:55",
+          "end": "11:20",
+          "title": "Invited Talk",
+          "isBreak": false
+        },
+        {
+          "start": "11:20",
+          "end": "11:45",
+          "title": "Learning What a Drug Will Do in Every Patient: The Next Frontier of AI in Medicine",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:00",
+          "title": "Structured Discussion: What Counts as Validation for a Patient World Model?",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Poster Session · Hall C1",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:20",
+          "title": "Repeated-Measure Leakage, Distribution Shift, and Reliability under Partial Observation in Patient World ModelsArjun Subramanian · Submission #32",
+          "isBreak": false
+        },
+        {
+          "start": "14:20",
+          "end": "14:40",
+          "title": "Matched Budgets or Meaningless Numbers: Baseline Under-Specification as the Weak Link in Patient World Model ValidationYuvanguru Balagurumoorthy · Submission #13",
+          "isBreak": false
+        },
+        {
+          "start": "14:40",
+          "end": "15:00",
+          "title": "Position: The Clinical Action Envelope: Controlling Intervention Authority in Longitudinal Health AI AgentsSrimonti Dutta, Akshata Kishore Moharir, Ratna Kandala,…",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:25",
+          "title": "Invited Talk",
+          "isBreak": false
+        },
+        {
+          "start": "15:25",
+          "end": "15:30",
+          "title": "Transition",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:20",
+          "title": "Consilient persona induction from observed behavior for user simulation by language models",
+          "isBreak": false
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Closing Panel: From Patient World Models to Reliable Clinical Evidence",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Best Paper Awards and Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137574": {
+      "location": "Atlanta · C205",
+      "date": "2026-12-12",
+      "url": "https://judge2026.github.io/",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:10",
+          "end": "10:00",
+          "title": "Keynote · Eugene Yan",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:20",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:20",
+          "end": "11:20",
+          "title": "Paper Session I",
+          "isBreak": false
+        },
+        {
+          "start": "11:20",
+          "end": "12:00",
+          "title": "Networking and early poster viewing",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Junior Spotlight Talk · s",
+          "isBreak": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Break & Networking",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Paper Session II",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:45",
+          "title": "Panel Discussion",
+          "isBreak": false
+        },
+        {
+          "start": "15:45",
+          "end": "17:00",
+          "title": "Poster Session & Networking",
+          "isBreak": true
+        }
+      ]
+    },
+    "137575": {
+      "location": "Atlanta · C201",
+      "date": "2026-12-13",
+      "url": "https://resource-aware-workshop.github.io/",
+      "items": [
+        {
+          "start": "08:20",
+          "end": "08:25",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:25",
+          "end": "09:00",
+          "title": "Keynote: Jason Cong (UCLA)Efficient Inference in the Agentic Era: From Model to Silicon",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "title": "Poster Session I (Hall C1)",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:05",
+          "title": "Keynote: Huan Sun (The Ohio State University)Loops Might Be the Next Dimension of Scaling: Generalization, Adaptive Computation, and Attention Residuals in Looped Transformers",
+          "isBreak": false
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "Oral: MiniCorp: The Last Mile of the AI Agent Firm ·",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "11:25",
+          "title": "Oral: How Do AI Agents Spend Your Money? Analyzing and Predicting Token Cost in Agentic Coding Tasks ·",
+          "isBreak": false
+        },
+        {
+          "start": "11:25",
+          "end": "12:00",
+          "title": "Keynote: Wei Xu (Georgia Tech)TL;DR for LLMs: Agent Meets Checklist for Long-Context Tasks",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:05",
+          "title": "Keynote: Chenyang Zhao (RadixArk)Serving Omni-Modal Models at Scale: Systems Design and Lessons from SGLang Omni",
+          "isBreak": false
+        },
+        {
+          "start": "14:05",
+          "end": "14:40",
+          "title": "Keynote: Pan Lu (Stanford University)Building Modular AI Agents for Scientific Discovery",
+          "isBreak": false
+        },
+        {
+          "start": "14:40",
+          "end": "14:50",
+          "title": "Oral: Not All Turns Are Equally Hard: Adaptive Thinking Budgets For Efficient Multi-Turn Reasoning in Agents ·",
+          "isBreak": false
+        },
+        {
+          "start": "14:50",
+          "end": "15:00",
+          "title": "Oral: Prefill, Decode, and Context: A Measured Energy Law for Agentic LLM Serving ·",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:30",
+          "title": "Poster Session II (Hall C1; coffee break 3:30–4:00 PM)",
+          "isBreak": true
+        }
+      ]
+    },
+    "137576": {
+      "location": "Atlanta · C108-C109",
+      "date": "2026-12-13",
+      "url": "https://sites.google.com/view/devai-workshop-2026/schedule",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks · Shify Treger",
+          "isBreak": false
+        },
+        {
+          "start": "09:10",
+          "end": "09:35",
+          "title": "Born Ready · Anthony M Zador",
+          "isBreak": false
+        },
+        {
+          "start": "09:35",
+          "end": "10:00",
+          "title": "Core Knowledge and Human Intelligence · Elizabeth Spelke",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:25",
+          "title": "Infant relationship reasoning · Ashley Thomas",
+          "isBreak": false
+        },
+        {
+          "start": "10:25",
+          "end": "10:55",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:55",
+          "end": "11:07",
+          "title": "Training trajectories and human visual development · Michela Proietti",
+          "isBreak": false
+        },
+        {
+          "start": "11:07",
+          "end": "11:19",
+          "title": "Intuitive physics in video models · Linlu Qiu",
+          "isBreak": false
+        },
+        {
+          "start": "11:19",
+          "end": "11:35",
+          "title": "Early visual degradation and word learning · Jeonghwan Cheon",
+          "isBreak": false
+        },
+        {
+          "start": "11:35",
+          "end": "12:00",
+          "title": "Language acquisition in the first 1000 days · Uri Hasson",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "14:30",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "14:30",
+          "end": "14:55",
+          "title": "Invited talk · Bria Long",
+          "isBreak": false
+        },
+        {
+          "start": "14:55",
+          "end": "15:20",
+          "title": "Learning through the eyes and ears of a child · Brenden Lake",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:45",
+          "title": "Invited talk · Josh Tenenbaum",
+          "isBreak": false
+        },
+        {
+          "start": "15:45",
+          "end": "16:05",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "16:05",
+          "end": "16:50",
+          "title": "Panel · Nature vs. nurture in the age of AI",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing remarks · Shify Treger",
+          "isBreak": false
+        }
+      ]
+    },
+    "137577": {
+      "location": "Atlanta · C211-213",
+      "date": "2026-12-12",
+      "url": "https://childsafety-ai.github.io/",
+      "items": [
+        {
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Opening · Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited talk · Yun Huang and Yang Wang",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited talk · Sauvik Das",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Contributed talks · Characterizing Risk",
+          "isBreak": false
+        },
+        {
+          "start": "10:00",
+          "end": "10:15",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:15",
+          "end": "10:45",
+          "title": "Invited talk · Riana Pfefferkorn",
+          "isBreak": false
+        },
+        {
+          "start": "10:45",
+          "end": "11:15",
+          "title": "Invited talk · Miranda Wei",
+          "isBreak": false
+        },
+        {
+          "start": "11:15",
+          "end": "11:45",
+          "title": "Discussion · Small-group discussion",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Contributed talks · Detection",
+          "isBreak": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited talk · Ana-Maria Cretu",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:15",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Invited talk · Robbie Torney",
+          "isBreak": false
+        },
+        {
+          "start": "14:45",
+          "end": "15:15",
+          "title": "Contributed talks · Evaluation",
+          "isBreak": false
+        },
+        {
+          "start": "15:15",
+          "end": "15:30",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:15",
+          "title": "Panel · Panel discussion",
+          "isBreak": false
+        },
+        {
+          "start": "16:15",
+          "end": "17:00",
+          "title": "Poster session",
+          "isBreak": true
+        }
+      ]
+    },
+    "137578": {
+      "location": "Atlanta · C108-C109",
+      "date": "2026-12-12",
+      "url": "https://interpretability4discovery.github.io/#timetable",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Welcome and opening remarks · Workshop organizers",
+          "isBreak": false
+        },
+        {
+          "start": "09:10",
+          "end": "09:40",
+          "title": "John F. Wu · Manifolds and Mechanisms in Astrophysics",
+          "isBreak": false
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Nicholas Wang · Biomedical Discovery Through Model Interpretability",
+          "isBreak": false
+        },
+        {
+          "start": "10:10",
+          "end": "10:30",
+          "title": "Coffee · Intermission",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Spotlight paper talks · Position: Mechanistic Interpretability Needs a Logic of Inference A Mechanistic Interpretability Study of an Astronomy Foundation Model Probing…",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Poster session 1 · Accepted papers",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch · Intermission",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Katrin Franke · Understanding the neural code: Using AI tools to advance understanding in neuroscience",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Gašper Beguš · Two ways of doing discovery with AI",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:30",
+          "title": "Poster session 2 · Accepted papers",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Coffee · Intermission",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:50",
+          "title": "Panel discussion · Interpretability for scientific discovery",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing remarks · Workshop organizers",
+          "isBreak": false
+        }
+      ]
+    },
+    "137579": {
+      "location": "Atlanta · C206",
+      "date": "2026-12-13",
+      "url": "https://clea-neurips.github.io/",
+      "items": [
+        {
+          "start": "08:20",
+          "end": "08:30",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "title": "Oral Paper Presentation I — Knowledge and Memory Evolution How do agents acquire and retain new knowledge? DKL: Decoupled Knowledge Learning for Instruction-Tuned…",
+          "isBreak": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "title": "Keynote 1 Speaker: Bing Liu (Professor of Computer Science, University of Illinois at Chicago) Title: From Continual Learning to AI Autonomy: Foundation Models Make It Easy",
+          "isBreak": false
+        },
+        {
+          "start": "10:30",
+          "end": "10:45",
+          "title": "Coffee Break 1",
+          "isBreak": true
+        },
+        {
+          "start": "10:45",
+          "end": "11:45",
+          "title": "Keynote 2 Speaker: Anbang Xu (Director of AI, NVIDIA) Title: Inside the Agent Factory: Building Enterprise AI Agents That Keep Learning, Safely and at Scale",
+          "isBreak": false
+        },
+        {
+          "start": "11:45",
+          "end": "12:30",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:30",
+          "title": "Keynote 3 Speaker: Azalia Mirhoseini (Assistant Professor of Computer Science, Stanford University) & Shayan Talaei (Ph.D. Candidate, Stanford University) Title: The…",
+          "isBreak": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:40",
+          "title": "Panel Discussion Conceptual Frameworks, Benchmarks, Open Source, Data Sharing, Security & Governance Bing Liu (Professor of Computer Science, University of Illinois at…",
+          "isBreak": false
+        },
+        {
+          "start": "14:40",
+          "end": "15:20",
+          "title": "Oral Presentation II — Reliable and Responsible Adaptation How do we ensure that continual changes are safe, reliable, and beneficial? Evolving Procedural Memory in the…",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:30",
+          "title": "Award Presentation & Closing Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Coffee Break 2",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Poster Session Poster boards A815⁠–⁠A824 / A915⁠–⁠A924",
+          "isBreak": true
+        }
+      ]
+    },
+    "137580": {
+      "location": "Atlanta · C202-C204",
+      "date": "2026-12-12",
+      "url": "https://ai-native-academia.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:10",
+          "end": "08:40",
+          "title": "Invited Talk 1 (Nihar B. Shah, Carnegie Mellon University) The Peer Review-LLM Situationship Filling in for Himabindu “Hima” Lakkaraju",
+          "isBreak": false
+        },
+        {
+          "start": "08:40",
+          "end": "09:10",
+          "title": "Invited Talk 2 (Kyunghyun Cho, New York University) Learning from teaching <Fundamentals of Machine Learning> in this new era",
+          "isBreak": false
+        },
+        {
+          "start": "09:10",
+          "end": "09:25",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:25",
+          "end": "09:40",
+          "title": "ARA Sponsor Talk & Award Announcement",
+          "isBreak": false
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Invited Talk 3 (Hiromu Yakura, Max Planck Institute for Human Development) Cultural Co-Evolution and Convergence between Humans and AI",
+          "isBreak": false
+        },
+        {
+          "start": "10:10",
+          "end": "10:40",
+          "title": "Invited Talk 4 (James Zou, Stanford University) Agentic knowledge and conferences",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "10:50",
+          "title": "#26 Who Gets to Submit? Regulating Submission Volume Through Token Mechanisms",
+          "isBreak": false
+        },
+        {
+          "start": "10:50",
+          "end": "11:00",
+          "title": "#38 Use and Effects of LLMs in Peer Review: A Randomized Experiment and Survey Study at ICML 2026 Involving Over 24,000 Papers and 17,000 Reviewers",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "11:10",
+          "title": "#57 A Missing Piece for Trustworthy AI Reviewers: From Benchmarking Rhetorical Robustness to SciCore Review",
+          "isBreak": false
+        },
+        {
+          "start": "11:10",
+          "end": "11:20",
+          "title": "#25 Benchmarking Agentic Review Systems",
+          "isBreak": false
+        },
+        {
+          "start": "11:20",
+          "end": "11:30",
+          "title": "#20 ARA: Agentic Reproducibility Assessment For Scalable Support Of Scientific Peer-Review",
+          "isBreak": false
+        },
+        {
+          "start": "11:30",
+          "end": "13:00",
+          "title": "Lunch & Poster Session",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Invited Talk 5 (Lin Peng, Baruch College, CUNY) AI, Opinion Ecosystems, and Finance",
+          "isBreak": false
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited Talk 6 (Yian Yin, Cornell University) AI and the Shifting Burden of Knowledge: Production, Evaluation, and the (Re)Organization of Expertise",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited Talk 7 (Nihar B. Shah, Carnegie Mellon University) Aladdin and the Magic Latex",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "14:50",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "14:50",
+          "end": "15:00",
+          "title": "#12 LLM Detection as an Intervention: Downstream Impact under Strategic User Behavior",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:10",
+          "title": "#88 Learning Automated Checklists to Reduce Lottery Effects in Scientific Peer Review",
+          "isBreak": false
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "#55 Position: Want Better ML Reviews? Stop Asking Nicely and Start Incentivizing with a Credit System",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "16:20",
+          "title": "All-PC-Chair Panel",
+          "isBreak": false
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Open Q&A with PC Chairs",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing Remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137581": {
+      "location": "Atlanta · C208-C209",
+      "date": "2026-12-13",
+      "url": "https://eval-interactive-agents-workshop.github.io/",
+      "items": [
+        {
+          "start": "08:25",
+          "end": "08:30",
+          "title": "Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited talk 1 · Sharon Li",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "10:00",
+          "title": "Poster session I and coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited talk 2 · Heinrich Peters",
+          "isBreak": false
+        },
+        {
+          "start": "10:30",
+          "end": "11:30",
+          "title": "Oral presentations",
+          "isBreak": false
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Invited talk 3 · Lianhui Qin",
+          "isBreak": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited talk 4 · Aviral Kumar",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk 5 · Tanmay Gupta",
+          "isBreak": false
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Invited talk 6 · Morteza Dehghani",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Poster session II and coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:50",
+          "title": "Panel",
+          "isBreak": false
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Awards and closing remarks",
+          "isBreak": false
+        }
+      ]
+    },
+    "137582": {
+      "location": "Atlanta · C101 (Aud)",
+      "date": "2026-12-12",
+      "url": "https://sites.google.com/view/dynafrontneurips26/Program",
+      "items": [
+        {
+          "start": "08:55",
+          "end": "09:00",
+          "title": "Opening remarks",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited talk · Lenka Zdeborová",
+          "isBreak": false
+        },
+        {
+          "start": "09:35",
+          "end": "10:05",
+          "title": "Invited talk · Qiang Liu",
+          "isBreak": false
+        },
+        {
+          "start": "10:10",
+          "end": "10:30",
+          "title": "Shared Actors Need Not Share Critics",
+          "isBreak": false
+        },
+        {
+          "start": "10:35",
+          "end": "10:55",
+          "title": "SURF · Steering the scalarization weight",
+          "isBreak": false
+        },
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Invited talk · Wenpin Tang",
+          "isBreak": false
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "12:30",
+          "title": "Lunch and poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "12:50",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "12:55",
+          "end": "13:20",
+          "title": "Best paper award and talk",
+          "isBreak": false
+        },
+        {
+          "start": "13:25",
+          "end": "13:55",
+          "title": "Invited talk · Tong Zhang",
+          "isBreak": false
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk · Tuo Zhao",
+          "isBreak": false
+        },
+        {
+          "start": "14:35",
+          "end": "14:55",
+          "title": "Optimal alternating regret · Yixin Tao and Weiqiang Zheng",
+          "isBreak": false
+        },
+        {
+          "start": "15:00",
+          "end": "15:20",
+          "title": "No-U-Turn Hamiltonian Optimization",
+          "isBreak": false
+        },
+        {
+          "start": "15:20",
+          "end": "15:50",
+          "title": "Coffee break and poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "15:50",
+          "end": "16:20",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Panel discussion",
+          "isBreak": false
+        }
+      ]
+    },
     "137681": {
       "location": "Sydney · C4.2",
       "date": "2026-12-12",
@@ -4945,6 +7448,73 @@
         }
       ]
     },
+    "137686": {
+      "location": "Atlanta · C210",
+      "date": "2026-12-12",
+      "url": "https://fusion-equilibrium-challenge.sophelio.io/",
+      "items": [
+        {
+          "start": "10:30",
+          "end": "10:40",
+          "title": "Welcome and challenge overview",
+          "isBreak": false
+        },
+        {
+          "start": "10:40",
+          "end": "10:55",
+          "title": "Challenge 1, 1st place, and Challenge 2, joint 2nd: Zenithon AI (Christopher Beckham and Zara Ercan)",
+          "isBreak": false
+        },
+        {
+          "start": "10:55",
+          "end": "11:10",
+          "title": "Challenge 2, joint 1st place: Team SII-Fusion (Jingyuan Gao)",
+          "isBreak": false
+        },
+        {
+          "start": "11:10",
+          "end": "11:25",
+          "title": "Challenge 1, 3rd place: AmadeusBio (Yangyi Liu)",
+          "isBreak": false
+        },
+        {
+          "start": "11:25",
+          "end": "11:40",
+          "title": "Challenge 2, joint 1st place: Akiyoshi Tsujita",
+          "isBreak": false
+        },
+        {
+          "start": "11:40",
+          "end": "11:55",
+          "title": "Challenge 1, 2nd place: Xiaoxiao Zhouyi (University of Bristol)",
+          "isBreak": false
+        },
+        {
+          "start": "11:55",
+          "end": "12:10",
+          "title": "Challenge 2, joint 2nd place: Lyra Zhornyak (ScalAR Lab)",
+          "isBreak": false
+        },
+        {
+          "start": "12:10",
+          "end": "12:25",
+          "title": "Challenge 2, joint 3rd place: Anas Elghoudane (Université de Montréal)",
+          "isBreak": false
+        },
+        {
+          "start": "12:25",
+          "end": "12:40",
+          "title": "Challenge 2, joint 3rd place: Team kim (Sunjoong Kim, Hyojung Cho and Hyeonjung Kim)",
+          "isBreak": false
+        },
+        {
+          "start": "12:40",
+          "end": "12:45",
+          "title": "Awards and close",
+          "isBreak": false
+        }
+      ]
+    },
     "137687": {
       "location": "Sydney · C4.3",
       "date": "2026-12-11",
@@ -5042,6 +7612,49 @@
           "start": "14:55",
           "end": "15:15",
           "title": "Awards Ceremony & Closing Remarks"
+        }
+      ]
+    },
+    "137694": {
+      "location": "Atlanta · C210",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/competition/137694",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:05",
+          "title": "Opening Remarks",
+          "isBreak": false
+        },
+        {
+          "start": "08:05",
+          "end": "08:35",
+          "title": "Limits before trust: how a market maker teaches its AI agents",
+          "isBreak": false
+        },
+        {
+          "start": "08:35",
+          "end": "09:00",
+          "title": "Under the Hood of Agentic Finance",
+          "isBreak": false
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee Break and Poster Session",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "09:50",
+          "title": "Is Depth Fully Utilized? Unlocking Depth Scaling via Residual Topology",
+          "isBreak": false
+        },
+        {
+          "start": "09:50",
+          "end": "10:15",
+          "title": "Learning to Learn: Context Optimization, Test-Time Adaptation, and Evaluation in Agentic Financial Research",
+          "isBreak": false
         }
       ]
     },
