@@ -253,6 +253,206 @@
         }
       ]
     },
+    "137493": {
+      "location": "Sydney · C2.5 - C2.6",
+      "date": "2026-12-11",
+      "url": "https://agentic-fmos.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Opening · Suparna Bhattacharya"
+        },
+        {
+          "start": "08:30",
+          "end": "09:15",
+          "title": "Keynote · Ion Stoica"
+        },
+        {
+          "start": "09:15",
+          "end": "09:30",
+          "title": "Morning break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited talk · Hongru Wang"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited talk · Bo Li"
+        },
+        {
+          "start": "10:30",
+          "end": "10:45",
+          "title": "Break and poster setup",
+          "isBreak": true
+        },
+        {
+          "start": "10:45",
+          "end": "11:00",
+          "title": "Invited talk · Deshraj Yadav"
+        },
+        {
+          "start": "11:00",
+          "end": "11:15",
+          "title": "Invited talk · Gosia Steinder"
+        },
+        {
+          "start": "11:15",
+          "end": "12:00",
+          "title": "Spotlight papers"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "14:10",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "14:10",
+          "end": "14:15",
+          "title": "Special session introduction · Ian Foster"
+        },
+        {
+          "start": "14:15",
+          "end": "14:30",
+          "title": "Mini keynote · Azalia Mirhoseini"
+        },
+        {
+          "start": "14:30",
+          "end": "14:45",
+          "title": "Mini keynote · Manish Gupta"
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Mini keynote · Yogesh Simmhan"
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "15:45",
+          "title": "Mini keynote · Mohamed Wahib"
+        },
+        {
+          "start": "15:45",
+          "end": "16:45",
+          "title": "Panel discussion"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Best paper award and closing"
+        }
+      ]
+    },
+    "137498": {
+      "location": "Sydney · Grand Ballroom B1",
+      "date": "2026-12-11",
+      "url": "https://agenticls.github.io/schedule.html",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:40",
+          "title": "Invited talk · Amir Shanehsazzadeh"
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Invited talk · Joy Jiao"
+        },
+        {
+          "start": "10:10",
+          "end": "10:20",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:20",
+          "end": "11:10",
+          "title": "Oral presentations"
+        },
+        {
+          "start": "11:10",
+          "end": "11:40",
+          "title": "Invited talk · Michelle Lee"
+        },
+        {
+          "start": "11:40",
+          "end": "12:30",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:00",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Invited talk · Le Cong"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited talk · Will Hua"
+        },
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "14:10",
+          "end": "15:10",
+          "title": "Panel discussion"
+        },
+        {
+          "start": "15:10",
+          "end": "15:20",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:20",
+          "end": "15:50",
+          "title": "BioReasoning Challenge announcement"
+        },
+        {
+          "start": "15:50",
+          "end": "16:50",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing remarks"
+        }
+      ]
+    },
     "137499": {
       "location": "Sydney · C4.4",
       "date": "2026-12-12",
@@ -722,6 +922,132 @@
         }
       ]
     },
+    "137509": {
+      "location": "Sydney · C3.6",
+      "date": "2026-12-11",
+      "url": "https://automlr.com/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:15",
+          "title": "Opening · Arjun Prakash"
+        },
+        {
+          "start": "08:15",
+          "end": "09:00",
+          "title": "Keynote · Mengdi Wang"
+        },
+        {
+          "start": "09:00",
+          "end": "09:20",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "Oral · Verified autoresearch for attention"
+        },
+        {
+          "start": "09:30",
+          "end": "09:40",
+          "title": "Discussant I"
+        },
+        {
+          "start": "09:40",
+          "end": "09:50",
+          "title": "Oral · MLE Agents"
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Discussant II"
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "Oral · Agora"
+        },
+        {
+          "start": "10:10",
+          "end": "10:20",
+          "title": "Discussant III"
+        },
+        {
+          "start": "10:20",
+          "end": "10:30",
+          "title": "Oral · Statistical learning"
+        },
+        {
+          "start": "10:30",
+          "end": "10:40",
+          "title": "Discussant IV"
+        },
+        {
+          "start": "10:40",
+          "end": "10:50",
+          "title": "Slack time"
+        },
+        {
+          "start": "10:50",
+          "end": "10:55",
+          "title": "Flash talk · Coding agents and world models"
+        },
+        {
+          "start": "10:55",
+          "end": "11:00",
+          "title": "Flash talk · Early stopping"
+        },
+        {
+          "start": "11:00",
+          "end": "11:05",
+          "title": "Flash talk · AutoEmbed"
+        },
+        {
+          "start": "11:10",
+          "end": "12:00",
+          "title": "Posters",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Posters and lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:45",
+          "title": "Keynote · Sherry Yang"
+        },
+        {
+          "start": "13:45",
+          "end": "14:25",
+          "title": "Breakout"
+        },
+        {
+          "start": "14:25",
+          "end": "14:45",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "14:45",
+          "end": "15:30",
+          "title": "Keynote · Marian-Andrei Rizoiu"
+        },
+        {
+          "start": "15:30",
+          "end": "16:15",
+          "title": "Panel"
+        },
+        {
+          "start": "16:15",
+          "end": "17:00",
+          "title": "Town hall and closing"
+        }
+      ]
+    },
     "137510": {
       "location": "Sydney · Hall 3",
       "date": "2026-12-11",
@@ -971,6 +1297,137 @@
           "start": "16:55",
           "end": "17:00",
           "title": "Closing"
+        }
+      ]
+    },
+    "137514": {
+      "location": "Sydney · C4.5",
+      "date": "2026-12-11",
+      "url": "https://fmts-workshop.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "08:10",
+          "end": "08:35",
+          "title": "Invited talk · Michael W. Mahoney"
+        },
+        {
+          "start": "08:35",
+          "end": "09:00",
+          "title": "Invited talk · Rose Yu"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "09:55",
+          "title": "Invited talk · Junnan Li"
+        },
+        {
+          "start": "09:55",
+          "end": "10:20",
+          "title": "Invited talk · Marinka Zitnik"
+        },
+        {
+          "start": "10:20",
+          "end": "10:45",
+          "title": "Invited talk · Flora Salim"
+        },
+        {
+          "start": "10:45",
+          "end": "10:55",
+          "title": "Oral · Training-free dependence for time series"
+        },
+        {
+          "start": "10:55",
+          "end": "11:05",
+          "title": "Oral · Frozen temporal representations"
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "Oral · WhatIf-Bench"
+        },
+        {
+          "start": "11:15",
+          "end": "11:25",
+          "title": "Oral · Simulation and experiments for physical systems"
+        },
+        {
+          "start": "11:25",
+          "end": "11:35",
+          "title": "Oral · Wearable health models"
+        },
+        {
+          "start": "11:35",
+          "end": "12:30",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:25",
+          "title": "Invited talk · Abdul Fatir Ansari"
+        },
+        {
+          "start": "13:25",
+          "end": "13:50",
+          "title": "Invited talk · Aditi Krishnapriyan"
+        },
+        {
+          "start": "13:50",
+          "end": "14:00",
+          "title": "Oral · Long-horizon forecasting comparisons"
+        },
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "Oral · Resolution reporting for forecasting"
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "Oral · Validation without warning"
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "Oral · Vendster"
+        },
+        {
+          "start": "14:30",
+          "end": "15:50",
+          "title": "Coffee break and poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "15:50",
+          "end": "16:15",
+          "title": "Invited talk · William Gilpin"
+        },
+        {
+          "start": "16:15",
+          "end": "16:40",
+          "title": "Invited talk · Daniel F. Schmidt"
+        },
+        {
+          "start": "16:40",
+          "end": "16:50",
+          "title": "Closing and awards"
         }
       ]
     },
