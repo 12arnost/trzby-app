@@ -563,6 +563,102 @@
         }
       ]
     },
+    "137500": {
+      "location": "Sydney · Hall 5",
+      "date": "2026-12-11",
+      "url": "https://agentwild-workshop.github.io/neurips2026/#schedule",
+      "items": [
+        {
+          "start": "08:05",
+          "end": "08:20",
+          "title": "Opening"
+        },
+        {
+          "start": "08:20",
+          "end": "08:55",
+          "title": "Invited talk · Dawn Song"
+        },
+        {
+          "start": "08:55",
+          "end": "09:25",
+          "title": "Invited talk · Qingyun Wu"
+        },
+        {
+          "start": "09:25",
+          "end": "09:50",
+          "title": "Oral presentations I"
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited talk · Jiawei Han"
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Invited talk · Zifan Wang"
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:55",
+          "title": "Panel discussion"
+        },
+        {
+          "start": "13:55",
+          "end": "14:15",
+          "title": "Oral presentations II"
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Invited talk · Yoshua Bengio"
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Invited talk · Daniel Shaar"
+        },
+        {
+          "start": "15:00",
+          "end": "15:15",
+          "title": "Invited talk · Dadi Atar"
+        },
+        {
+          "start": "15:15",
+          "end": "15:45",
+          "title": "Invited talk · Udari Madhushani Sehwag"
+        },
+        {
+          "start": "15:45",
+          "end": "16:00",
+          "title": "Awards and closing remarks"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Poster session II",
+          "isBreak": true
+        }
+      ]
+    },
     "137501": {
       "location": "Sydney · Hall 3",
       "date": "2026-12-12",
@@ -673,6 +769,96 @@
         }
       ]
     },
+    "137502": {
+      "location": "Sydney · Cockle Bay Room 1",
+      "date": "2026-12-11",
+      "url": "https://bialign.org/",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:15",
+          "title": "Welcome · Hua Shen"
+        },
+        {
+          "start": "09:15",
+          "end": "09:25",
+          "title": "Opening · Yoshua Bengio"
+        },
+        {
+          "start": "09:25",
+          "end": "09:55",
+          "title": "Talk · Brian Tse"
+        },
+        {
+          "start": "09:55",
+          "end": "10:25",
+          "title": "Talk · Grace Lam"
+        },
+        {
+          "start": "10:25",
+          "end": "10:55",
+          "title": "Talk · Aaron Roth"
+        },
+        {
+          "start": "10:55",
+          "end": "11:35",
+          "title": "Poster session I and coffee",
+          "isBreak": true
+        },
+        {
+          "start": "11:35",
+          "end": "12:15",
+          "title": "Panel discussion I"
+        },
+        {
+          "start": "12:15",
+          "end": "13:15",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:15",
+          "end": "13:45",
+          "title": "Talk · Shayne Longpre"
+        },
+        {
+          "start": "13:45",
+          "end": "14:00",
+          "title": "Talk · Karl Berzins"
+        },
+        {
+          "start": "14:00",
+          "end": "14:40",
+          "title": "Panel discussion II"
+        },
+        {
+          "start": "14:40",
+          "end": "15:05",
+          "title": "Spotlight papers"
+        },
+        {
+          "start": "15:05",
+          "end": "15:45",
+          "title": "Poster session II and coffee",
+          "isBreak": true
+        },
+        {
+          "start": "15:45",
+          "end": "16:15",
+          "title": "Talk · Verena Rieser"
+        },
+        {
+          "start": "16:15",
+          "end": "16:45",
+          "title": "Talk · Herman Cappelen"
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Awards and closing"
+        }
+      ]
+    },
     "137504": {
       "location": "Sydney · C4.2",
       "date": "2026-12-11",
@@ -728,6 +914,106 @@
           "start": "16:30",
           "end": "17:00",
           "title": "Panel discussion"
+        }
+      ]
+    },
+    "137505": {
+      "location": "Sydney · E5.4 - E5.5",
+      "date": "2026-12-11",
+      "url": "https://nemo.semantic.review/#program",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening"
+        },
+        {
+          "start": "09:10",
+          "end": "09:50",
+          "title": "Keynote · Luigi Palmieri"
+        },
+        {
+          "start": "09:50",
+          "end": "10:05",
+          "title": "Paper 29 · Option shielding"
+        },
+        {
+          "start": "10:05",
+          "end": "10:20",
+          "title": "Paper 47 · Meta-Ctrl"
+        },
+        {
+          "start": "10:20",
+          "end": "10:35",
+          "title": "Paper 66 · Grounding assembly instructions"
+        },
+        {
+          "start": "10:35",
+          "end": "10:50",
+          "title": "Paper 43 · Symbolic model repair"
+        },
+        {
+          "start": "10:50",
+          "end": "11:05",
+          "title": "Paper 52 · House Rules"
+        },
+        {
+          "start": "11:05",
+          "end": "11:20",
+          "title": "Paper 16 · MindTopo"
+        },
+        {
+          "start": "11:20",
+          "end": "12:00",
+          "title": "Keynote · Subbarao Kambhampati"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:45",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "13:45",
+          "end": "14:20",
+          "title": "Keynote · Pascal Bercher"
+        },
+        {
+          "start": "14:20",
+          "end": "14:35",
+          "title": "Paper 41 · Refining policy structure"
+        },
+        {
+          "start": "14:35",
+          "end": "14:50",
+          "title": "Paper 30 · Discrete actions"
+        },
+        {
+          "start": "14:50",
+          "end": "15:35",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "15:35",
+          "end": "16:15",
+          "title": "Keynote · Alberto Castellini"
+        },
+        {
+          "start": "16:15",
+          "end": "16:50",
+          "title": "Discussion and breakouts"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing and awards"
         }
       ]
     },
@@ -1152,6 +1438,92 @@
           "start": "16:40",
           "end": "17:00",
           "title": "Awards and closing · Christopher D. Manning"
+        }
+      ]
+    },
+    "137511": {
+      "location": "Sydney · C4.1",
+      "date": "2026-12-11",
+      "url": "https://www.worldmodels-physicalai.com/#schedule",
+      "items": [
+        {
+          "start": "08:25",
+          "end": "08:30",
+          "title": "Opening"
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited talk · Gerard Pons-Moll"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited talk · Jan Eric Lenssen"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited talk · Mengyue Yang"
+        },
+        {
+          "start": "10:30",
+          "end": "11:10",
+          "title": "Challenge results I"
+        },
+        {
+          "start": "11:10",
+          "end": "12:00",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Invited talk · Max Jiang"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited talk · Danijar Hafner"
+        },
+        {
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Panel debate"
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Poster session II and coffee",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Invited talk · Elahe Arani"
+        },
+        {
+          "start": "16:00",
+          "end": "16:40",
+          "title": "Challenge results II"
+        },
+        {
+          "start": "16:40",
+          "end": "17:00",
+          "title": "Closing remarks"
         }
       ]
     },
@@ -1611,6 +1983,117 @@
         }
       ]
     },
+    "137517": {
+      "location": "Sydney · Parkside 2",
+      "date": "2026-12-11",
+      "url": "https://robowm-ws.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening"
+        },
+        {
+          "start": "08:10",
+          "end": "08:20",
+          "title": "Oral · Adaptive rollout truncation"
+        },
+        {
+          "start": "08:20",
+          "end": "08:30",
+          "title": "Oral · ThinkWorld"
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited talk · Kristen Grauman"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited talk · Jie Tan"
+        },
+        {
+          "start": "10:00",
+          "end": "10:10",
+          "title": "Oral · LIBERO-MAX"
+        },
+        {
+          "start": "10:10",
+          "end": "10:20",
+          "title": "Oral · PointZero"
+        },
+        {
+          "start": "10:20",
+          "end": "10:30",
+          "title": "Oral · Hydra-0"
+        },
+        {
+          "start": "10:30",
+          "end": "10:40",
+          "title": "Oral · Multisensory continual learning"
+        },
+        {
+          "start": "10:40",
+          "end": "11:00",
+          "title": "Best paper awards"
+        },
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Invited talk · Max Jiang"
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Invited talk · Hang Zhao"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "14:00",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk · Paul Liang"
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Invited talk · Tsung-Yi Lin"
+        },
+        {
+          "start": "15:00",
+          "end": "15:15",
+          "title": "Coffee break and demo setup",
+          "isBreak": true
+        },
+        {
+          "start": "15:15",
+          "end": "16:15",
+          "title": "Demo and networking"
+        },
+        {
+          "start": "16:15",
+          "end": "17:00",
+          "title": "Panel discussion"
+        }
+      ]
+    },
     "137518": {
       "location": "Sydney · C2.2 - C2.3",
       "date": "2026-12-11",
@@ -1703,6 +2186,101 @@
           "end": "17:00",
           "title": "Poster session II",
           "isBreak": true
+        }
+      ]
+    },
+    "137519": {
+      "location": "Sydney · C3.2",
+      "date": "2026-12-11",
+      "url": "https://eethanshi.github.io/stochastic-dynamics-2026/#schedule",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening"
+        },
+        {
+          "start": "09:10",
+          "end": "09:45",
+          "title": "Invited talk · Anima Anandkumar"
+        },
+        {
+          "start": "09:45",
+          "end": "10:20",
+          "title": "Invited talk · Zongyi Li"
+        },
+        {
+          "start": "10:20",
+          "end": "11:05",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "11:05",
+          "end": "11:40",
+          "title": "Invited talk · Gary Froyland"
+        },
+        {
+          "start": "11:40",
+          "end": "12:00",
+          "title": "Oral · StochLOB"
+        },
+        {
+          "start": "12:00",
+          "end": "12:20",
+          "title": "Oral · SHIFT"
+        },
+        {
+          "start": "12:20",
+          "end": "13:00",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:35",
+          "title": "Invited talk · Nikola Kovachki"
+        },
+        {
+          "start": "13:35",
+          "end": "14:10",
+          "title": "Invited talk · Liang Hong"
+        },
+        {
+          "start": "14:10",
+          "end": "14:55",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "14:55",
+          "end": "15:30",
+          "title": "Invited talk · Hao Ni"
+        },
+        {
+          "start": "15:30",
+          "end": "15:50",
+          "title": "Oral · SDECast"
+        },
+        {
+          "start": "15:50",
+          "end": "16:10",
+          "title": "Oral · Rare events with diffusion models"
+        },
+        {
+          "start": "16:10",
+          "end": "16:30",
+          "title": "Oral · Normalizing flow maps"
+        },
+        {
+          "start": "16:30",
+          "end": "16:50",
+          "title": "Oral · Learned reflected diffusions"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Awards and closing"
         }
       ]
     },
@@ -1873,6 +2451,89 @@
           "start": "16:30",
           "end": "17:00",
           "title": "Invited talk · Anirudh Goyal"
+        }
+      ]
+    },
+    "137523": {
+      "location": "Sydney · C3.4 - C3.5",
+      "date": "2026-12-11",
+      "url": "https://marscod.github.io/AABA4ET.NeurIPS.2026/schedule.html",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening · Atsunori Moteki"
+        },
+        {
+          "start": "08:10",
+          "end": "08:40",
+          "title": "Sponsor talk and tutorial"
+        },
+        {
+          "start": "08:40",
+          "end": "09:10",
+          "title": "Spotlight talks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:50",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "09:50",
+          "end": "10:10",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:10",
+          "end": "11:10",
+          "title": "Invited talks · Vishakh Padmakumar and Yu Su"
+        },
+        {
+          "start": "11:10",
+          "end": "12:10",
+          "title": "Panel discussion"
+        },
+        {
+          "start": "12:10",
+          "end": "13:10",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:10",
+          "end": "13:50",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "13:50",
+          "end": "14:50",
+          "title": "Invited talks · Liang Zheng and Qinghua Lu"
+        },
+        {
+          "start": "14:50",
+          "end": "15:10",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:10",
+          "end": "16:10",
+          "title": "Invited talks · Vincent Sunn Chen and Wei-Peng Chen"
+        },
+        {
+          "start": "16:10",
+          "end": "16:20",
+          "title": "Closing · Alexandre Drouin"
+        },
+        {
+          "start": "16:20",
+          "end": "17:00",
+          "title": "Poster session III",
+          "isBreak": true
         }
       ]
     },
