@@ -3032,6 +3032,43 @@
         }
       ]
     },
+    "137687": {
+      "location": "Sydney · C4.3",
+      "date": "2026-12-11",
+      "url": "https://robosyn-bench.net/#/workshop",
+      "items": [
+        {
+          "start": "10:30",
+          "end": "10:40",
+          "title": "Opening and competition introduction"
+        },
+        {
+          "start": "10:40",
+          "end": "11:10",
+          "title": "Invited talk · Stone Tao"
+        },
+        {
+          "start": "11:10",
+          "end": "11:40",
+          "title": "Invited talk · Yueci Deng"
+        },
+        {
+          "start": "11:40",
+          "end": "12:00",
+          "title": "Competition results"
+        },
+        {
+          "start": "12:00",
+          "end": "12:35",
+          "title": "Finalist presentations"
+        },
+        {
+          "start": "12:35",
+          "end": "12:45",
+          "title": "Awards and closing"
+        }
+      ]
+    },
     "180223": {
       "location": "Sydney · Pyrmont Theatre",
       "date": "2026-12-06",
