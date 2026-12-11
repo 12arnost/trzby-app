@@ -86,6 +86,95 @@
         }
       ]
     },
+    "137484": {
+      "location": "Sydney · C4.8",
+      "date": "2026-12-12",
+      "url": "https://embodiedsr.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "Opening"
+        },
+        {
+          "start": "08:40",
+          "end": "09:20",
+          "title": "Invited talk · Jiajun Wu"
+        },
+        {
+          "start": "09:20",
+          "end": "10:00",
+          "title": "Invited talk · Sifei Liu"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Oral presentations · 4MT-VLM and SpatialClaw"
+        },
+        {
+          "start": "10:30",
+          "end": "10:50",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "10:50",
+          "end": "11:20",
+          "title": "Demos · WCM and CROSS"
+        },
+        {
+          "start": "11:20",
+          "end": "12:00",
+          "title": "Invited talk · Manling Li"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:40",
+          "title": "Invited talk · Katerina Fragkiadaki"
+        },
+        {
+          "start": "13:40",
+          "end": "14:20",
+          "title": "Invited talk · Kaichen Zhou"
+        },
+        {
+          "start": "14:20",
+          "end": "14:50",
+          "title": "Oral presentations · WOVEN and WeaveRL"
+        },
+        {
+          "start": "14:50",
+          "end": "15:05",
+          "title": "Demo · ARROW"
+        },
+        {
+          "start": "15:05",
+          "end": "15:40",
+          "title": "Coffee and posters",
+          "isBreak": true
+        },
+        {
+          "start": "15:40",
+          "end": "16:20",
+          "title": "Invited talk · Jialong Wu"
+        },
+        {
+          "start": "16:20",
+          "end": "17:00",
+          "title": "Invited talk · Yilun Du"
+        }
+      ],
+      "window": {
+        "start": "08:30",
+        "end": "17:00"
+      }
+    },
     "137485": {
       "location": "Sydney · Hall 4",
       "date": "2026-12-11",
@@ -155,6 +244,328 @@
           "title": "Extended abstract spotlight talks"
         }
       ]
+    },
+    "137486": {
+      "location": "Sydney · Parkside 2",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137486",
+      "items": [
+        {
+          "start": "08:30",
+          "end": "08:40",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "08:40",
+          "end": "09:10",
+          "title": "Invited talk by Sherry Yang Building Scalable Action Priors for Robotic Agents"
+        },
+        {
+          "start": "09:10",
+          "end": "09:40",
+          "title": "Invited talk by Adam White What makes a pretrained representation useful for a new goal?"
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Oral presentation 1"
+        },
+        {
+          "start": "10:10",
+          "end": "10:20",
+          "title": "Best paper award ceremony"
+        },
+        {
+          "start": "10:20",
+          "end": "10:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Invited talk by Benjamin Eysenbach (virtual) Seeing like an (Empowered) Agent"
+        },
+        {
+          "start": "11:00",
+          "end": "11:30",
+          "title": "Invited talk by Fabio Ramos Building Efficient Agents by Generalizing Task and Motion Planning Systems"
+        },
+        {
+          "start": "11:30",
+          "end": "12:15",
+          "title": "Poster session 1 + coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "12:15",
+          "end": "13:00",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Invited talk by Aviral Kumar (virtual) Self Pretraining for Self-Improvement"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited talk by Yujin Tang Making Foundation Models Act: Orchestration and Self-Improvement"
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk by Na (Lina) Li (virtual) Representation-based reinforcement learning and agentic systems for physical AI"
+        },
+        {
+          "start": "14:30",
+          "end": "14:45",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "14:45",
+          "end": "15:30",
+          "title": "Panel discussion"
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "Oral presentation 2"
+        },
+        {
+          "start": "16:05",
+          "end": "16:50",
+          "title": "Poster session 2",
+          "isBreak": true
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing remarks & best poster awards"
+        }
+      ]
+    },
+    "137487": {
+      "location": "Sydney · Hall 2",
+      "date": "2026-12-12",
+      "url": "https://sites.google.com/view/ai4mat/schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:15",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "08:15",
+          "end": "08:45",
+          "title": "Do We Need All This Data? From Data to Agency in the Age of Automated Instrumentation · Sergey Kalinin"
+        },
+        {
+          "start": "08:45",
+          "end": "08:55",
+          "title": "Human–AI Discovery of Governing Reaction Principles for Geological Hydrogen Production"
+        },
+        {
+          "start": "08:55",
+          "end": "09:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Building the Robotic Layer of the AI Science Factory · Julie Shah (Virtual)"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Can Autonomous Experiments Teach Us How to Represent Materials? · Zeyuan Ni"
+        },
+        {
+          "start": "10:30",
+          "end": "11:15",
+          "title": "Automating Discovery That Delivers: When AI Meets the Messiness of Real Experiments"
+        },
+        {
+          "start": "11:15",
+          "end": "11:25",
+          "title": "Benchmarking featurisation methods for segmenting HRTEM images"
+        },
+        {
+          "start": "11:25",
+          "end": "11:35",
+          "title": "FrOGS: Discrete Neural Sampler for Independent Alloy Configurations Across Chemical Conditions"
+        },
+        {
+          "start": "11:35",
+          "end": "12:30",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:30",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Learning When Signals Are Scarce: From Reasoning and Drug Discovery to Materials · Yatao Bian"
+        },
+        {
+          "start": "14:00",
+          "end": "14:10",
+          "title": "Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale"
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "Let CSP Be Your ANCHOR: Adaptive Crystal Search over Frozen Structure Priors"
+        },
+        {
+          "start": "14:20",
+          "end": "14:30",
+          "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation"
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Aligning AI Agents with Science: From Epistemic Values to Concrete Evaluations · Savannah Thais (Virtual)"
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "15:40",
+          "title": "Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction"
+        },
+        {
+          "start": "15:40",
+          "end": "15:50",
+          "title": "Towards a General-Purpose Model for the Chemistry Discovery Workflow"
+        },
+        {
+          "start": "15:50",
+          "end": "16:00",
+          "title": "Atomistic Language Models Understand and Generate Materials"
+        },
+        {
+          "start": "16:00",
+          "end": "16:10",
+          "title": "Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents"
+        },
+        {
+          "start": "16:10",
+          "end": "16:20",
+          "title": "Developing a Crystal Structure Prediction Algorithm with Agent-Guided Search"
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Scaling Atomistic Simulations for Materials, Chemistry and Biology · Stefano Falletta"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing remarks"
+        }
+      ]
+    },
+    "137488": {
+      "location": "Sydney · Hall 5",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137488",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:35",
+          "title": "Invited talk · Seshendra Nalla"
+        },
+        {
+          "start": "09:35",
+          "end": "10:00",
+          "title": "Invited talk · Ion Stoica"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Oral session I (3 × 10 min)"
+        },
+        {
+          "start": "10:30",
+          "end": "10:55",
+          "title": "Invited talk · Pin-Yu Chen"
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:25",
+          "title": "Invited talk · Azalia Mirhoseini"
+        },
+        {
+          "start": "13:25",
+          "end": "13:50",
+          "title": "Invited talk · Yu Su"
+        },
+        {
+          "start": "13:50",
+          "end": "14:15",
+          "title": "Invited talk · Dhaval Patel"
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Oral session II (3 × 10 min)"
+        },
+        {
+          "start": "14:45",
+          "end": "15:45",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "15:45",
+          "end": "16:30",
+          "title": "Panel: “What can’t we verify yet, and what would it take?”"
+        },
+        {
+          "start": "16:30",
+          "end": "16:45",
+          "title": "What I changed my mind about / Research discussion"
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing remarks and awards"
+        }
+      ],
+      "window": {
+        "start": "09:00",
+        "end": "17:00"
+      }
     },
     "137489": {
       "location": "Sydney · C4.5",
@@ -247,9 +658,363 @@
         },
         {
           "start": "16:10",
-          "end": "17:00",
+          "end": "16:55",
           "title": "Poster session II",
           "isBreak": true
+        },
+        {
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Closing remarks"
+        }
+      ]
+    },
+    "137490": {
+      "location": "Sydney · C3.3",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137490",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:40",
+          "title": "Linguistic and Interpretative Capabilities of Foundation Models for Language · Wray Buntine"
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Beyond correctness: linguistic perspectives on good AI answers · Cécile Paris"
+        },
+        {
+          "start": "10:10",
+          "end": "10:40",
+          "title": "Less Superhuman Language Models · Tal Linzen"
+        },
+        {
+          "start": "10:40",
+          "end": "10:46",
+          "title": "Can AI Understand the Language of Origami? · Emanuele Sansone"
+        },
+        {
+          "start": "10:46",
+          "end": "10:52",
+          "title": "Talk Like a Molecular Graph: Chemical Representations for Large Language Models · Nicholas Runcie"
+        },
+        {
+          "start": "10:52",
+          "end": "10:58",
+          "title": "Beyond Structural Unification: A Perspective and Roadmap on Unified Multimodal Models · Jindong Wang"
+        },
+        {
+          "start": "10:58",
+          "end": "11:04",
+          "title": "Same Answer, Different Path: Measuring Prompt Sensitivity Beyond Task Outcomes in Small Language Models · Kaibang Zhang"
+        },
+        {
+          "start": "11:04",
+          "end": "11:10",
+          "title": "What Is a Clarification? Estimating Model-Dependent Input Ambiguity · Tim Tomov"
+        },
+        {
+          "start": "11:10",
+          "end": "11:16",
+          "title": "Adaptive Content-Contrastive Decoding for Representation-Robust Tabular Reasoning · Alfy Samuel"
+        },
+        {
+          "start": "11:16",
+          "end": "11:22",
+          "title": "Representation-Aligned Auxiliary Supervision for Language Model Adaptation · Kunwoong Kim"
+        },
+        {
+          "start": "11:22",
+          "end": "11:36",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "11:36",
+          "end": "11:42",
+          "title": "Triplet-Aware Sparse Higher-Order Attention for Natural Language Understanding · Yan Liu"
+        },
+        {
+          "start": "11:42",
+          "end": "11:48",
+          "title": "Where Natural Language Ends in Agents: Executable Skill Composition with MetaSkill · Kai Han"
+        },
+        {
+          "start": "11:48",
+          "end": "11:54",
+          "title": "Intra-Trajectory Consistency for Reward Modeling · Chaoyang Zhou"
+        },
+        {
+          "start": "11:54",
+          "end": "12:00",
+          "title": "The Assistant Persona Differs Across Languages in Activation Space · Daniel Yoo"
+        },
+        {
+          "start": "12:00",
+          "end": "12:06",
+          "title": "Model Hypnosis: Strong control of AI via additive subliminal effects · Benedict Tessler"
+        },
+        {
+          "start": "12:06",
+          "end": "13:00",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Linguistic structure, probability, and language processing in humans and large language models · Roger Levy Online"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "How linguistic relationships shape representation · Jey Han Lau"
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Mechanistic-Driven AI Safety and Alignment · Usman Naseem"
+        },
+        {
+          "start": "14:30",
+          "end": "14:45",
+          "title": "Whole-Book Formalization in the Age of LLMs · Cezary Kaliszyk"
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "What Should an Instruction Make Explicit? Language and Planning in Foundation Models · Reza Haffari"
+        },
+        {
+          "start": "15:30",
+          "end": "16:00",
+          "title": "The Structure of Semantic Representation in Embedding Space · Eduard Hovy"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Poster Session & Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "17:00",
+          "end": "17:10",
+          "title": "Closing Remarks"
+        }
+      ],
+      "window": {
+        "start": "09:00",
+        "end": "17:10"
+      }
+    },
+    "137491": {
+      "location": "Sydney · C2.5 - C2.6",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137491",
+      "items": [
+        {
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Invited talk | Christine Chen: AI for control and operation of modern power grids: opportunities and challenges"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Coffee Break and poster setup",
+          "isBreak": true
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited talk | Weiwei Yang: From GridSFM to Asemic: Foundation Models for Feasible Grid Decisions"
+        },
+        {
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Invited talk | Nando Ochoa: Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data"
+        },
+        {
+          "start": "10:30",
+          "end": "10:45",
+          "title": "Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift"
+        },
+        {
+          "start": "10:45",
+          "end": "11:30",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "11:30",
+          "end": "12:00",
+          "title": "Invited talk | Hendrik Hamann: Quo vadis - Grid Foundation Models"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Invited talk · Luis Piloto during networking lunch"
+        },
+        {
+          "start": "13:00",
+          "end": "13:45",
+          "title": "Panel: \"What would it take for AI models to enter a power grid control room?\" Panelists Perspectives (30 min) + Audience Q&A (15 min)"
+        },
+        {
+          "start": "13:45",
+          "end": "14:00",
+          "title": "FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations"
+        },
+        {
+          "start": "14:00",
+          "end": "14:30",
+          "title": "Invited talk | Pascal Van Hentenryck: Trustworthy AI for Power Systems Operations"
+        },
+        {
+          "start": "14:30",
+          "end": "15:00",
+          "title": "Invited talk | Minghua Chen: Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions"
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "15:45",
+          "title": "Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses"
+        },
+        {
+          "start": "15:45",
+          "end": "16:15",
+          "title": "Invited talk | Bernardo Costa: Can we detect multistage strategies in the Energy market?"
+        },
+        {
+          "start": "16:15",
+          "end": "16:30",
+          "title": "Toward Out-of-Distribution Generalization in Neural AC Power Flow"
+        },
+        {
+          "start": "16:30",
+          "end": "16:45",
+          "title": "Closing remarks and best-paper announcement"
+        }
+      ]
+    },
+    "137492": {
+      "location": "Sydney · Grand Ballroom B1",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137492",
+      "items": [
+        {
+          "start": "08:30",
+          "end": "08:35",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:35",
+          "end": "09:10",
+          "title": "Charlotte Deane Invited Talk"
+        },
+        {
+          "start": "09:10",
+          "end": "09:45",
+          "title": "Adam Zsolt Wagner Invited Talk"
+        },
+        {
+          "start": "09:45",
+          "end": "10:00",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:00",
+          "end": "10:35",
+          "title": "Anna Scaglione Invited Talk"
+        },
+        {
+          "start": "10:35",
+          "end": "10:45",
+          "title": "Hard to Find, Easy to Fool: Witness Rank for Budgeted Scientific Verification"
+        },
+        {
+          "start": "10:45",
+          "end": "10:55",
+          "title": "AdaptNTK: Adaptive Uncertainty Quantification and Active Learning for Neural Network Potentials"
+        },
+        {
+          "start": "10:55",
+          "end": "11:05",
+          "title": "Rapid Generation of Antibody Conformational Ensembles Using Machine Learning"
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "Contributed Talks Block 1"
+        },
+        {
+          "start": "12:30",
+          "end": "13:05",
+          "title": "Amanda Barnard Invited Talk"
+        },
+        {
+          "start": "13:05",
+          "end": "13:40",
+          "title": "Teresa Head-Gordon Invited Talk"
+        },
+        {
+          "start": "13:40",
+          "end": "13:50",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:50",
+          "end": "14:25",
+          "title": "Mario Krenn Invited Talk"
+        },
+        {
+          "start": "14:25",
+          "end": "15:25",
+          "title": "Panel"
+        },
+        {
+          "start": "15:25",
+          "end": "15:35",
+          "title": "Two Faces of Missing Mass: Hallucination and Discovery in Language Models"
+        },
+        {
+          "start": "15:35",
+          "end": "15:45",
+          "title": "ML4SCIENCE-BENCH: Benchmarking Autonomous Agents on End-to-End Machine Learning for Science"
+        },
+        {
+          "start": "15:45",
+          "end": "15:55",
+          "title": "Agentic Job Scheduling for Scientific Distributed Computing via Active Knowledge Extraction"
+        },
+        {
+          "start": "15:55",
+          "end": "16:00",
+          "title": "Closing Remarks"
         }
       ]
     },
@@ -357,6 +1122,386 @@
           "start": "16:50",
           "end": "17:00",
           "title": "Best paper award and closing"
+        }
+      ]
+    },
+    "137494": {
+      "location": "Sydney · Cockle Bay Room 1",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137494",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:10",
+          "end": "08:45",
+          "title": "Invited talk I What Can Explainable AI Do for Medicine? Hugues Turbé University of Geneva"
+        },
+        {
+          "start": "08:45",
+          "end": "09:20",
+          "title": "Invited talk II ColonAI: A Hybrid Framework for High-Fidelity Colon Segmentation in CT Colonography Catarina Pinto Moreira University of Technology Sydney"
+        },
+        {
+          "start": "09:20",
+          "end": "10:50",
+          "title": "Poster Session I & Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:50",
+          "end": "11:25",
+          "title": "Invited talk III Operator-theoretic and learning approaches to climate analysis Gary Froyland UNSW Sydney"
+        },
+        {
+          "start": "11:25",
+          "end": "12:00",
+          "title": "Invited talk IV From forecasting to downscaling with neural operators and diffusion Flora Salim UNSW Sydney"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:35",
+          "title": "Invited talk V Application-driven interpretability in AI-for-climate David Rolnick McGill University & Mila"
+        },
+        {
+          "start": "13:35",
+          "end": "14:20",
+          "title": "Panel discussion The Interpretability Gap: Is a “Black Box” Prediction Better than No Prediction? Panelists: Catarina Pinto Moreira, Gary Froyland, David Rolnick, Mina Bjelogrlic Moderator: Leonardo Pesce"
+        },
+        {
+          "start": "14:20",
+          "end": "14:35",
+          "title": "Contributed talk I Learning Interpretable Parametric Neural ODEs for Bifurcating Dynamical Systems Mario Sinani, Ben Moseley, Andrew Wynn, Urban Fasel, Rafael Palacios, Steven Brunton"
+        },
+        {
+          "start": "14:35",
+          "end": "14:50",
+          "title": "Contributed talk II Beyond Post-Hoc Saliency: Assessing Mechanistic Representation Interventions in a Deep Learning Weather Model Philine Lou Bommer, Marlene Kretschmer, Emma Kasteleyn, Anna Hedström, Ana Lucic, Fanny Lehmann, Marina MC Höhne"
+        },
+        {
+          "start": "15:00",
+          "end": "15:30",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:30",
+          "end": "15:45",
+          "title": "Contributed talk III MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification Donghyun Lee, Taehoon Lee, GeonHee Ahn, Jieun Kim, Jihyun Park, Suyeon Cho, Yoona Kim, Chaerim Shin, Hoi Ri Moon, Jonggeol Na, Sukho Hong, Jihwan OH, Soo Kyung Kim"
+        },
+        {
+          "start": "15:45",
+          "end": "16:00",
+          "title": "Contributed talk IV Emergent Codon Frame Representations and Causal Translation Steering in Genomic Foundation Models Jake Kovalic, Rachel C. Zhang, Shirley Ho, Siavash Golkar"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Poster Session II",
+          "isBreak": true
+        }
+      ]
+    },
+    "137495": {
+      "location": "Sydney · C3.4 - C3.5",
+      "date": "2026-12-12",
+      "url": "https://iab-agents.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:10",
+          "end": "08:45",
+          "title": "Keynote: Armando Solar-Lezama — Promoting autonomy without losing control"
+        },
+        {
+          "start": "08:45",
+          "end": "09:20",
+          "title": "Keynote: Diyi Yang (Remote) — Agents at Work: Collaboration and Collusion"
+        },
+        {
+          "start": "09:20",
+          "end": "09:32",
+          "title": "Probing agent overeagerness in realistic settings with continuation audits"
+        },
+        {
+          "start": "09:32",
+          "end": "09:38",
+          "title": "Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents"
+        },
+        {
+          "start": "09:38",
+          "end": "09:44",
+          "title": "RLVR Makes Agents Win More, but Not Necessarily Reason Better"
+        },
+        {
+          "start": "09:44",
+          "end": "09:56",
+          "title": "Tokengeist: Multi-Turn Attribution Tracing in Agentic Conversations"
+        },
+        {
+          "start": "09:56",
+          "end": "10:05",
+          "title": "Transition / Buffer",
+          "isBreak": true
+        },
+        {
+          "start": "10:05",
+          "end": "10:45",
+          "title": "Panel 1 · Observing and evaluating agents"
+        },
+        {
+          "start": "10:45",
+          "end": "11:50",
+          "title": "Poster session I and coffee",
+          "isBreak": true
+        },
+        {
+          "start": "11:50",
+          "end": "12:50",
+          "title": "Lunch break",
+          "isBreak": true
+        },
+        {
+          "start": "12:50",
+          "end": "13:25",
+          "title": "Keynote: Marc-Alexandre Côté — TALES: Interpreting Agent Behavior Through Text Adventures"
+        },
+        {
+          "start": "13:25",
+          "end": "14:00",
+          "title": "Keynote: Ziang Xiao — Evaluation is Power. How can we use it well?"
+        },
+        {
+          "start": "14:00",
+          "end": "14:12",
+          "title": "Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics"
+        },
+        {
+          "start": "14:12",
+          "end": "14:24",
+          "title": "Lessons from Team Agent: When AI ‘Teammates’ Enter the Human Ecosystem of Work"
+        },
+        {
+          "start": "14:24",
+          "end": "14:30",
+          "title": "StepShield: When, Not Whether to Intervene on Rogue Agents"
+        },
+        {
+          "start": "14:30",
+          "end": "14:36",
+          "title": "VerifierContractBench: Interpreting Meta-Agent Changes to Agent Evaluators"
+        },
+        {
+          "start": "14:36",
+          "end": "14:48",
+          "title": "GLEE Competition: Setup & Findings"
+        },
+        {
+          "start": "14:48",
+          "end": "15:00",
+          "title": "Transition / Buffer",
+          "isBreak": true
+        },
+        {
+          "start": "15:00",
+          "end": "15:40",
+          "title": "Panel 2 · Working with agents"
+        },
+        {
+          "start": "15:40",
+          "end": "16:40",
+          "title": "Poster session II and coffee",
+          "isBreak": true
+        },
+        {
+          "start": "16:40",
+          "end": "17:00",
+          "title": "Best paper award and closing"
+        }
+      ]
+    },
+    "137496": {
+      "location": "Sydney · C3.6",
+      "date": "2026-12-12",
+      "url": "https://odi2026.github.io/#schedule",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:05",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:05",
+          "end": "08:20",
+          "title": "Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations"
+        },
+        {
+          "start": "08:20",
+          "end": "08:35",
+          "title": "Quantization-Aware Distillation for 4-Bit On-Device Language Models"
+        },
+        {
+          "start": "08:35",
+          "end": "09:10",
+          "title": "Learning with Imperfect Physics: Rethinking Optimization for Analog On-Device AI"
+        },
+        {
+          "start": "09:10",
+          "end": "09:25",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:25",
+          "end": "10:00",
+          "title": "Invited Talk: Aishwarya Kamath"
+        },
+        {
+          "start": "10:00",
+          "end": "10:35",
+          "title": "Invited Talk: Yi Ma"
+        },
+        {
+          "start": "10:35",
+          "end": "11:35",
+          "title": "Poster session I",
+          "isBreak": true
+        },
+        {
+          "start": "11:35",
+          "end": "12:35",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "12:35",
+          "end": "13:10",
+          "title": "Invited Talk: Chelsea Finn"
+        },
+        {
+          "start": "13:10",
+          "end": "13:45",
+          "title": "Invited Talk: Pavlo Molchanov"
+        },
+        {
+          "start": "13:45",
+          "end": "14:00",
+          "title": "Best Paper Award & Talk"
+        },
+        {
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Panel Discussion"
+        },
+        {
+          "start": "15:00",
+          "end": "15:15",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:15",
+          "end": "16:15",
+          "title": "Poster session II",
+          "isBreak": true
+        },
+        {
+          "start": "16:15",
+          "end": "16:30",
+          "title": "Benchmarking Human-Video-Prompted Robot Adaptation under Deployment Scene Constraints"
+        },
+        {
+          "start": "16:30",
+          "end": "16:45",
+          "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers"
+        },
+        {
+          "start": "16:45",
+          "end": "16:50",
+          "title": "Closing Remarks"
+        }
+      ]
+    },
+    "137497": {
+      "location": "Sydney · C3.2",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137497",
+      "items": [
+        {
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "09:10",
+          "end": "09:40",
+          "title": "Invited Talk 1"
+        },
+        {
+          "start": "09:40",
+          "end": "10:10",
+          "title": "Invited Talk 2"
+        },
+        {
+          "start": "10:10",
+          "end": "10:30",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:30",
+          "end": "11:00",
+          "title": "Oral Presentation 1"
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited Talk 3"
+        },
+        {
+          "start": "15:00",
+          "end": "15:20",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:20",
+          "end": "15:50",
+          "title": "Oral Presentation 2"
+        },
+        {
+          "start": "15:50",
+          "end": "16:20",
+          "title": "Invited Talk 4"
+        },
+        {
+          "start": "16:20",
+          "end": "16:50",
+          "title": "Panel Discussion"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing Remarks"
         }
       ]
     },
@@ -859,6 +2004,101 @@
         }
       ]
     },
+    "137503": {
+      "location": "Sydney · E5.4 - E5.5",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137503",
+      "items": [
+        {
+          "start": "09:20",
+          "end": "09:30",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Keynote: AI policy and regulation"
+        },
+        {
+          "start": "10:00",
+          "end": "10:15",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "10:15",
+          "end": "10:45",
+          "title": "What a Breakthrough Looks Like in Biomedical Science · Jonathan Golob"
+        },
+        {
+          "start": "10:45",
+          "end": "11:15",
+          "title": "Invited talk: Capabilities and Risks of Frontier Biology Models and Agents in Scientific Hypothesis Generation"
+        },
+        {
+          "start": "11:15",
+          "end": "12:00",
+          "title": "Panel: AI Capability Claims in Biomedical Research: Keeping Up with the Evidence"
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Invited talk: AI's Hippocratic Oath: Is \"Do No Harm\" Possible in a World of Biased Data?"
+        },
+        {
+          "start": "13:30",
+          "end": "14:00",
+          "title": "Invited Talk: Deep Learning in Medicine: Some Lessons from Epidemiology and Genomics"
+        },
+        {
+          "start": "14:00",
+          "end": "14:15",
+          "title": "Guardrail erosion in domain fine-tuned large language models: A paired audit of knowledge-centric abstention in biomedical LLMs"
+        },
+        {
+          "start": "14:15",
+          "end": "14:30",
+          "title": "Deployment-Centered Evaluation: A Case Study on User Feedback with EHR-Integrated Language Models"
+        },
+        {
+          "start": "14:30",
+          "end": "14:45",
+          "title": "Right Number, Wrong Conclusion: Seven Failures in Clinical ML Evaluation"
+        },
+        {
+          "start": "14:45",
+          "end": "15:10",
+          "title": "Coffee break",
+          "isBreak": true
+        },
+        {
+          "start": "15:10",
+          "end": "15:40",
+          "title": "Keynote: Closing the AI Trust Gap: From Capability Claims to Measurable Assurance"
+        },
+        {
+          "start": "15:40",
+          "end": "16:00",
+          "title": "Case study: Deeply Personalised Computing Matters: Our Health in Our Hands as a Case Study on Closing the Translation Gap"
+        },
+        {
+          "start": "16:00",
+          "end": "16:45",
+          "title": "Panel: From Diagnosis to Practice: How Can We Close the Translation Gap in Biomedical AI?"
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing Remarks"
+        }
+      ]
+    },
     "137504": {
       "location": "Sydney · C4.2",
       "date": "2026-12-11",
@@ -1016,6 +2256,146 @@
           "title": "Closing and awards"
         }
       ]
+    },
+    "137506": {
+      "location": "Sydney · Parkside 1",
+      "date": "2026-12-12",
+      "url": "https://genai4health.github.io/",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening"
+        },
+        {
+          "start": "08:10",
+          "end": "08:25",
+          "title": "Talk · Hoifung Poon"
+        },
+        {
+          "start": "08:25",
+          "end": "08:40",
+          "title": "Talk · Pranav Rajpurkar"
+        },
+        {
+          "start": "08:40",
+          "end": "08:55",
+          "title": "Talk · Xuanhe Zhao"
+        },
+        {
+          "start": "08:55",
+          "end": "09:10",
+          "title": "Talk · Subhabrata Mukherjee"
+        },
+        {
+          "start": "09:10",
+          "end": "09:25",
+          "title": "Talk · Jinman Kim"
+        },
+        {
+          "start": "09:25",
+          "end": "09:40",
+          "title": "Talk · Karan Singhal"
+        },
+        {
+          "start": "09:40",
+          "end": "09:55",
+          "title": "Talk · Harsha Nori"
+        },
+        {
+          "start": "09:55",
+          "end": "10:10",
+          "title": "Talk · Volodymyr Kuleshov"
+        },
+        {
+          "start": "10:10",
+          "end": "10:25",
+          "title": "Talk · Stefano Ermon"
+        },
+        {
+          "start": "10:25",
+          "end": "11:05",
+          "title": "Panel I"
+        },
+        {
+          "start": "11:05",
+          "end": "11:25",
+          "title": "Lightning talks I"
+        },
+        {
+          "start": "11:25",
+          "end": "12:00",
+          "title": "Poster session and networking",
+          "isBreak": true
+        },
+        {
+          "start": "12:00",
+          "end": "13:00",
+          "title": "Lunch and posters",
+          "isBreak": true
+        },
+        {
+          "start": "13:00",
+          "end": "13:15",
+          "title": "Talk · Nigam Shah"
+        },
+        {
+          "start": "13:15",
+          "end": "13:30",
+          "title": "Talk · Enrico Coiera"
+        },
+        {
+          "start": "13:30",
+          "end": "13:45",
+          "title": "Talk · Liliana Laranjo"
+        },
+        {
+          "start": "13:45",
+          "end": "14:15",
+          "title": "Talk · Haider Warraich"
+        },
+        {
+          "start": "14:15",
+          "end": "14:30",
+          "title": "Talk · Ying Ding"
+        },
+        {
+          "start": "14:30",
+          "end": "14:45",
+          "title": "Talk · Takufumi Yanagisawa"
+        },
+        {
+          "start": "14:45",
+          "end": "15:25",
+          "title": "Panel II"
+        },
+        {
+          "start": "15:25",
+          "end": "15:50",
+          "title": "Lightning talks II"
+        },
+        {
+          "start": "15:50",
+          "end": "16:20",
+          "title": "Coffee and networking",
+          "isBreak": true
+        },
+        {
+          "start": "16:20",
+          "end": "16:45",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "16:45",
+          "end": "17:00",
+          "title": "Closing"
+        }
+      ],
+      "window": {
+        "start": "08:00",
+        "end": "17:00"
+      }
     },
     "137507": {
       "location": "Sydney · Hall 4",
@@ -1524,6 +2904,116 @@
           "start": "16:40",
           "end": "17:00",
           "title": "Closing remarks"
+        }
+      ]
+    },
+    "137512": {
+      "location": "Sydney · C4.11",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137512",
+      "items": [
+        {
+          "start": "08:30",
+          "end": "08:45",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:45",
+          "end": "09:30",
+          "title": "Invited Talk 1 - From Reaction to Reasoning: Toward a Foundation Model for Social Communication"
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Coffee Break & Poster Setup",
+          "isBreak": true
+        },
+        {
+          "start": "10:00",
+          "end": "10:45",
+          "title": "Invited Talk: Bringing Holistic Audio-Visual Avatars into the 3D World"
+        },
+        {
+          "start": "10:45",
+          "end": "10:55",
+          "title": "From Voice Activity to Active Listening: A Semantic Turn-Taking Controller for Full-Duplex Voice Agents"
+        },
+        {
+          "start": "10:55",
+          "end": "11:05",
+          "title": "Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents"
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "From Text to Voice: How Real-Time Pipelines Change Interruption Recovery in Cascaded Clinical Agents"
+        },
+        {
+          "start": "11:15",
+          "end": "11:25",
+          "title": "Spoken Dialogue Arena: A Live, Full-Duplex A/B Evaluation Platform for Spoken Dialogue Systems"
+        },
+        {
+          "start": "11:25",
+          "end": "11:30",
+          "title": "Oral Session - Full-Duplex Speech, Turn-Taking, and Interruption"
+        },
+        {
+          "start": "11:30",
+          "end": "12:15",
+          "title": "Invited Talk 3 - From Saliency to Scanpaths: Modelling wandering eyes"
+        },
+        {
+          "start": "12:15",
+          "end": "13:45",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "13:45",
+          "end": "13:55",
+          "title": "TAPE: A Training-Free Remedy for Temporal Amnesia in Streaming Video Understanding"
+        },
+        {
+          "start": "13:55",
+          "end": "14:05",
+          "title": "Reference-Based Directed Granger Gain for Evaluating Speech-Conditioned Listener Motion"
+        },
+        {
+          "start": "14:05",
+          "end": "14:15",
+          "title": "The Puppet Test: Toward a Nonverbal Interaction Benchmark for Human-Robot Interaction"
+        },
+        {
+          "start": "14:15",
+          "end": "14:25",
+          "title": "PAIR: Perceptual Affective Inference and Regulation in a Real-Time Multimodal Conversational Agent"
+        },
+        {
+          "start": "14:25",
+          "end": "14:30",
+          "title": "Oral Session - Multimodal, Embodied, and Visual Interaction"
+        },
+        {
+          "start": "14:30",
+          "end": "15:15",
+          "title": "Invited Talk: Feeling in Real Time: Affective Intelligence for Conversational Agents"
+        },
+        {
+          "start": "15:30",
+          "end": "16:15",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "16:15",
+          "end": "16:50",
+          "title": "Panel Discussion"
+        },
+        {
+          "start": "16:50",
+          "end": "17:00",
+          "title": "Closing Remarks"
         }
       ]
     },
@@ -2384,6 +3874,102 @@
         }
       ]
     },
+    "137521": {
+      "location": "Sydney · Grand Ballroom B2 - B3",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137521",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:10",
+          "end": "08:35",
+          "title": "Huazhe Xu: Toward Generalizable Home Robot"
+        },
+        {
+          "start": "08:40",
+          "end": "09:05",
+          "title": "Yadan Luo: Train Apart, Merge Later: Mergeability for Generalist Robot Policies"
+        },
+        {
+          "start": "09:05",
+          "end": "09:25",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "09:25",
+          "end": "09:50",
+          "title": "Weiming Zhi: Learning High-Dimensional Robot Skills from Demonstration"
+        },
+        {
+          "start": "09:55",
+          "end": "10:20",
+          "title": "Jing Wang: GR00T 2: Scaling World-Action Models for Generalist Robots"
+        },
+        {
+          "start": "10:20",
+          "end": "11:00",
+          "title": "Oral presentations (6 talks)"
+        },
+        {
+          "start": "11:00",
+          "end": "12:30",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "12:30",
+          "end": "13:30",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "13:55",
+          "title": "Jenny Seidenschwarz & James Grieve: World Models as the Route to Zero-Shot Robotics"
+        },
+        {
+          "start": "14:00",
+          "end": "14:25",
+          "title": "Maria Bauza Villalonga: Dexterous Robotic Manipulation at Scale through Large Language Models"
+        },
+        {
+          "start": "14:30",
+          "end": "14:55",
+          "title": "Mengdi Xu: Toward Adaptable Generalist Robots in Human-Centered Environments"
+        },
+        {
+          "start": "15:00",
+          "end": "15:20",
+          "title": "Coffee Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:20",
+          "end": "15:45",
+          "title": "Michael Milford: Lessons from Animal Navigation and Neuroscience About Learning"
+        },
+        {
+          "start": "15:45",
+          "end": "16:30",
+          "title": "Panel: Is zero-shot Physical AI a realistic near-term goal?"
+        },
+        {
+          "start": "16:30",
+          "end": "16:50",
+          "title": "Best Paper Talk + Award"
+        },
+        {
+          "start": "16:50",
+          "end": "16:55",
+          "title": "Closing Remarks"
+        }
+      ]
+    },
     "137522": {
       "location": "Sydney · Cockle Bay Room 2",
       "date": "2026-12-12",
@@ -2534,6 +4120,91 @@
           "end": "17:00",
           "title": "Poster session III",
           "isBreak": true
+        }
+      ]
+    },
+    "137524": {
+      "location": "Sydney · C4.1",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/workshop/137524",
+      "items": [
+        {
+          "start": "08:40",
+          "end": "09:00",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "09:00",
+          "end": "09:30",
+          "title": "Invited Talk: Aileen Nielsen"
+        },
+        {
+          "start": "09:30",
+          "end": "10:00",
+          "title": "Invited Talk: Sewon Min"
+        },
+        {
+          "start": "10:00",
+          "end": "10:15",
+          "title": "Networking Break",
+          "isBreak": true
+        },
+        {
+          "start": "10:15",
+          "end": "11:15",
+          "title": "Fireside Chat: Data Attribution and Law"
+        },
+        {
+          "start": "11:15",
+          "end": "11:45",
+          "title": "Invited Talk: Chandler Squires"
+        },
+        {
+          "start": "11:45",
+          "end": "12:45",
+          "title": "Lunch Break",
+          "isBreak": true
+        },
+        {
+          "start": "12:45",
+          "end": "13:00",
+          "title": "Contributed Talk: Tracing Generated Samples to Training-Data Clusters in Flow-Matching Models"
+        },
+        {
+          "start": "13:00",
+          "end": "13:15",
+          "title": "Contributed Talk: Data Attribution Should Guide Pretraining"
+        },
+        {
+          "start": "13:15",
+          "end": "13:30",
+          "title": "Contributed Talk: LinMix: Data Mixing as Linear Domain Attribution"
+        },
+        {
+          "start": "13:30",
+          "end": "13:45",
+          "title": "Contributed Talk: From Behavior to Provenance: Attributing Tabular Foundation Models to Synthetic Pretraining Data"
+        },
+        {
+          "start": "13:45",
+          "end": "14:15",
+          "title": "Invited Talk: A. Feder Cooper"
+        },
+        {
+          "start": "14:15",
+          "end": "14:45",
+          "title": "Invited Talk: Bryan Kian Hsiang Low"
+        },
+        {
+          "start": "14:45",
+          "end": "16:15",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "16:15",
+          "end": "16:30",
+          "title": "Closing Remarks and Awards"
         }
       ]
     },
@@ -2968,8 +4639,13 @@
         },
         {
           "start": "08:40",
+          "end": "08:50",
+          "title": "The Platonic Brain: Representational Convergence in EEG Foundation Models"
+        },
+        {
+          "start": "09:00",
           "end": "09:10",
-          "title": "Spotlight talks I"
+          "title": "Pretraining for Sample-Efficient Neural Interfaces"
         },
         {
           "start": "09:10",
@@ -2978,8 +4654,18 @@
         },
         {
           "start": "09:40",
+          "end": "09:50",
+          "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies"
+        },
+        {
+          "start": "09:50",
+          "end": "10:00",
+          "title": "Decoding Unseen Concepts from fMRI to Image via Encoder-generated fMRI Training"
+        },
+        {
+          "start": "10:00",
           "end": "10:10",
-          "title": "Spotlight talks II"
+          "title": "CorticAll: A Universal Cortical Decoder"
         },
         {
           "start": "10:10",
@@ -3010,8 +4696,18 @@
         },
         {
           "start": "14:00",
+          "end": "14:10",
+          "title": "Decoding financial trading decisions in the wild with physiological foundation models and LLMs"
+        },
+        {
+          "start": "14:10",
+          "end": "14:20",
+          "title": "Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled"
+        },
+        {
+          "start": "14:20",
           "end": "14:30",
-          "title": "Spotlight talks III"
+          "title": "Scaling Whole-Body Human Musculoskeletal Behavior Emulation for Specificity and Diversity"
         },
         {
           "start": "14:30",
@@ -3029,6 +4725,149 @@
           "end": "17:00",
           "title": "Poster and demo session II",
           "isBreak": true
+        }
+      ]
+    },
+    "137681": {
+      "location": "Sydney · C4.2",
+      "date": "2026-12-12",
+      "url": "https://roco-spring.github.io/#schedule",
+      "items": [
+        {
+          "start": "14:45",
+          "end": "14:50",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "14:50",
+          "end": "15:30",
+          "title": "Invited Talk: Matteo Poggi"
+        },
+        {
+          "start": "15:30",
+          "end": "15:45",
+          "title": "Questions and Discussion with Matteo Poggi"
+        },
+        {
+          "start": "15:45",
+          "end": "16:05",
+          "title": "Oral Presentation: Team RoCo-19 (15 min talk + 5 min discussion)"
+        },
+        {
+          "start": "16:05",
+          "end": "16:20",
+          "title": "Oral Presentation: Team RoCo-23 (10 min talk + 5 min discussion)"
+        },
+        {
+          "start": "16:20",
+          "end": "16:30",
+          "title": "Closing Remarks"
+        },
+        {
+          "start": "16:30",
+          "end": "17:00",
+          "title": "Extended Poster Session",
+          "isBreak": true
+        }
+      ]
+    },
+    "137683": {
+      "location": "Sydney · C4.3",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/competition/137683",
+      "items": [
+        {
+          "start": "10:30",
+          "end": "10:40",
+          "title": "Welcome from the organizers and opening remarks"
+        },
+        {
+          "start": "10:40",
+          "end": "10:50",
+          "title": "Contributions from UN data partners"
+        },
+        {
+          "start": "10:50",
+          "end": "11:30",
+          "title": "Panel: Evaluating AI's Ability to Predict People"
+        },
+        {
+          "start": "11:30",
+          "end": "11:40",
+          "title": "Outcomes of the Competition"
+        },
+        {
+          "start": "11:40",
+          "end": "11:47",
+          "title": "SimulacraBench Technical Report: Survey-Pretrained Tabular Foundation Models, Adapted and Validated in the Evaluation Container"
+        },
+        {
+          "start": "11:47",
+          "end": "11:54",
+          "title": "SimulacraBench Technical Report: Tri-Foundation-Model Log-Linear Stacking with Structured Skip Decomposition and KKT Floor Calibration"
+        },
+        {
+          "start": "11:54",
+          "end": "12:01",
+          "title": "SimulacraBench Technical Report: A Tabular Foundation Model Ensemble with Gated Runtime Fine-Tuning"
+        },
+        {
+          "start": "12:01",
+          "end": "12:08",
+          "title": "HAPPY: Budget-Aware Survey Completion with Causilo and Kumo-Large"
+        },
+        {
+          "start": "12:08",
+          "end": "12:15",
+          "title": "SimulacraBench Technical Report: Structural Priors Are All You Need"
+        },
+        {
+          "start": "12:15",
+          "end": "12:45",
+          "title": "Poster session",
+          "isBreak": true
+        }
+      ]
+    },
+    "137684": {
+      "location": "Sydney · C4.3",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/competition/137684",
+      "items": [
+        {
+          "start": "08:00",
+          "end": "08:15",
+          "title": "Opening Remarks"
+        },
+        {
+          "start": "08:15",
+          "end": "08:35",
+          "title": "CMD-AMP: Conditioned Masked Discrete Diffusion for Antimicrobial Peptide Design"
+        },
+        {
+          "start": "08:35",
+          "end": "08:55",
+          "title": "Wet-lab-calibrated composition ranking for generative AMP design"
+        },
+        {
+          "start": "08:55",
+          "end": "09:15",
+          "title": "Evolutionary diffusion"
+        },
+        {
+          "start": "09:15",
+          "end": "09:35",
+          "title": "Self-imitation learning for AMP design (SIL-AMP)"
+        },
+        {
+          "start": "09:35",
+          "end": "09:55",
+          "title": "Physicochemically Conditioned Generation of Antimicrobial Peptides (Center for AI in Chemistry)"
+        },
+        {
+          "start": "09:55",
+          "end": "10:15",
+          "title": "AmpGPT2 (IMI Münster)"
         }
       ]
     },
@@ -3066,6 +4905,69 @@
           "start": "12:35",
           "end": "12:45",
           "title": "Awards and closing"
+        }
+      ]
+    },
+    "137692": {
+      "location": "Sydney · C4.3",
+      "date": "2026-12-12",
+      "url": "https://neurips.cc/virtual/2026/competition/137692",
+      "items": [
+        {
+          "start": "13:00",
+          "end": "13:10",
+          "title": "Opening Remarks & Challenge Overview"
+        },
+        {
+          "start": "13:10",
+          "end": "13:20",
+          "title": "Main Track 1st Place: Perch AI"
+        },
+        {
+          "start": "13:20",
+          "end": "13:25",
+          "title": "Main Track 2nd Place: Cookie"
+        },
+        {
+          "start": "13:25",
+          "end": "13:30",
+          "title": "Main Track 3rd Place: Code42"
+        },
+        {
+          "start": "13:30",
+          "end": "13:40",
+          "title": "Open-Weight Track 1st Place: JX intelligence"
+        },
+        {
+          "start": "13:40",
+          "end": "13:45",
+          "title": "Open-Weight Track 2nd Place: IIIXR Lab"
+        },
+        {
+          "start": "13:45",
+          "end": "13:50",
+          "title": "Open-Weight Track 3rd Place: Cookie"
+        },
+        {
+          "start": "13:50",
+          "end": "13:55",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "13:55",
+          "end": "14:25",
+          "title": "Invited Talk: Ranjay Krishna"
+        },
+        {
+          "start": "14:25",
+          "end": "14:55",
+          "title": "Invited Talk: Jiajun Wu"
+        },
+        {
+          "start": "14:55",
+          "end": "15:15",
+          "title": "Awards Ceremony & Closing Remarks"
         }
       ]
     },
