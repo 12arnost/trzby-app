@@ -2,6 +2,142 @@
   "schemaVersion": 1,
   "event": "neurips-2026",
   "days": {
-    "2026-12-12": []
+    "2026-12-12": [
+      {
+        "name": "Vladislav Gogulinsky",
+        "rooms": [
+          {
+            "kit": 43,
+            "location": "Sydney · C2.2 - C2.3"
+          },
+          {
+            "kit": 24,
+            "location": "Sydney · C2.5 - C2.6"
+          },
+          {
+            "kit": 48,
+            "location": "Sydney · C3.2"
+          },
+          {
+            "kit": 33,
+            "location": "Sydney · C3.3"
+          }
+        ]
+      },
+      {
+        "name": "Jan Buda",
+        "rooms": [
+          {
+            "kit": 51,
+            "location": "Sydney · C3.4 - C3.5"
+          },
+          {
+            "kit": 40,
+            "location": "Sydney · C3.6"
+          },
+          {
+            "kit": 46,
+            "location": "Sydney · C4.1"
+          },
+          {
+            "kit": 47,
+            "location": "Sydney · C4.2"
+          }
+        ]
+      },
+      {
+        "name": "Daniel Hladík",
+        "rooms": [
+          {
+            "kit": 45,
+            "location": "Sydney · C4.3"
+          },
+          {
+            "kit": 52,
+            "location": "Sydney · C4.4"
+          },
+          {
+            "kit": 56,
+            "location": "Sydney · C4.5"
+          }
+        ]
+      },
+      {
+        "name": "Radovan Kouřil",
+        "rooms": [
+          {
+            "kit": 53,
+            "location": "Sydney · C4.8"
+          },
+          {
+            "kit": 58,
+            "location": "Sydney · C4.11"
+          }
+        ]
+      },
+      {
+        "name": "Arnošt Masný",
+        "rooms": [
+          {
+            "kit": 21,
+            "location": "Sydney · Hall 1"
+          },
+          {
+            "kit": 29,
+            "location": "Sydney · Hall 2"
+          },
+          {
+            "kit": 42,
+            "location": "Sydney · Hall 3"
+          },
+          {
+            "kit": 49,
+            "location": "Sydney · Hall 4"
+          }
+        ]
+      },
+      {
+        "name": "Jakub Tesař",
+        "rooms": [
+          {
+            "kit": 57,
+            "location": "Sydney · E5.4 - E5.5"
+          },
+          {
+            "kit": 41,
+            "location": "Sydney · Hall 5"
+          },
+          {
+            "kit": 55,
+            "location": "Sydney · Parkside 1"
+          },
+          {
+            "kit": 54,
+            "location": "Sydney · Parkside 2"
+          }
+        ]
+      },
+      {
+        "name": "Jiří Stojan",
+        "rooms": [
+          {
+            "kit": 50,
+            "location": "Sydney · Grand Ballroom B1"
+          },
+          {
+            "kit": 44,
+            "location": "Sydney · Grand Ballroom B2 - B3"
+          },
+          {
+            "kit": 22,
+            "location": "Sydney · Cockle Bay Room 1"
+          },
+          {
+            "kit": 26,
+            "location": "Sydney · Cockle Bay Room 2"
+          }
+        ]
+      }
+    ]
   }
 }
