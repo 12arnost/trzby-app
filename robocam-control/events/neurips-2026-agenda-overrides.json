@@ -922,7 +922,7 @@
     "137492": {
       "location": "Sydney · Grand Ballroom B1",
       "date": "2026-12-12",
-      "url": "https://neurips.cc/virtual/2026/workshop/137492",
+      "url": "https://ai4sciencecommunity.github.io/neurips26/schedule.html",
       "items": [
         {
           "start": "08:30",
@@ -942,8 +942,7 @@
         {
           "start": "09:45",
           "end": "10:00",
-          "title": "Coffee Break",
-          "isBreak": true
+          "title": "AbbVie AI Partnerships · Sunny Kang"
         },
         {
           "start": "10:00",
@@ -969,6 +968,12 @@
           "start": "11:05",
           "end": "11:15",
           "title": "Contributed Talks Block 1"
+        },
+        {
+          "start": "11:15",
+          "end": "12:30",
+          "title": "Poster session I",
+          "isBreak": true
         },
         {
           "start": "12:30",
@@ -1015,6 +1020,12 @@
           "start": "15:55",
           "end": "16:00",
           "title": "Closing Remarks"
+        },
+        {
+          "start": "16:00",
+          "end": "17:00",
+          "title": "Poster session II",
+          "isBreak": true
         }
       ]
     },
@@ -1438,7 +1449,7 @@
     "137497": {
       "location": "Sydney · C3.2",
       "date": "2026-12-12",
-      "url": "https://neurips.cc/virtual/2026/workshop/137497",
+      "url": "https://beyond-private-training.ai.studio/",
       "items": [
         {
           "start": "09:00",
@@ -1448,23 +1459,34 @@
         {
           "start": "09:10",
           "end": "09:40",
-          "title": "Invited Talk 1"
+          "title": "Invited talk · Zinan Lin"
         },
         {
           "start": "09:40",
           "end": "10:10",
-          "title": "Invited Talk 2"
+          "title": "Invited talk · Chulin Xie"
         },
         {
           "start": "10:10",
           "end": "10:30",
-          "title": "Coffee Break",
+          "title": "Coffee break",
           "isBreak": true
         },
         {
           "start": "10:30",
+          "end": "10:45",
+          "title": "Cross-user poisoning · Atharv Singh Patlan"
+        },
+        {
+          "start": "10:45",
           "end": "11:00",
-          "title": "Oral Presentation 1"
+          "title": "Private selection from public candidates · Tomas Gonzalez"
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "title": "Poster session I",
+          "isBreak": true
         },
         {
           "start": "12:00",
@@ -1475,33 +1497,44 @@
         {
           "start": "13:30",
           "end": "14:00",
-          "title": "Invited Talk 3"
+          "title": "Invited talk · Saeed Mahloujifar"
+        },
+        {
+          "start": "14:00",
+          "end": "15:00",
+          "title": "Poster session II",
+          "isBreak": true
         },
         {
           "start": "15:00",
           "end": "15:20",
-          "title": "Coffee Break",
+          "title": "Coffee break",
           "isBreak": true
         },
         {
           "start": "15:20",
+          "end": "15:35",
+          "title": "Membership inference in private evolution · Daniil Filienko"
+        },
+        {
+          "start": "15:35",
           "end": "15:50",
-          "title": "Oral Presentation 2"
+          "title": "Concept unlearning in diffusion models · Saemi Moon"
         },
         {
           "start": "15:50",
           "end": "16:20",
-          "title": "Invited Talk 4"
+          "title": "Invited talk · Dinh Thai Hoang"
         },
         {
           "start": "16:20",
           "end": "16:50",
-          "title": "Panel Discussion"
+          "title": "Panel discussion"
         },
         {
           "start": "16:50",
           "end": "17:00",
-          "title": "Closing Remarks"
+          "title": "Closing remarks"
         }
       ]
     },
@@ -1624,11 +1657,6 @@
           "title": "Invited talk · Yinghao Xu"
         },
         {
-          "start": "09:40",
-          "end": "09:50",
-          "title": "Spotlight · What world models should forget"
-        },
-        {
           "start": "09:50",
           "end": "10:00",
           "title": "Spotlight · World drift and question identity"
@@ -1650,13 +1678,19 @@
         },
         {
           "start": "11:00",
-          "end": "",
+          "end": "11:05",
+          "title": "Poster session introduction",
+          "isBreak": false
+        },
+        {
+          "start": "11:05",
+          "end": "12:00",
           "title": "Poster session I",
           "isBreak": true
         },
         {
           "start": "12:00",
-          "end": "",
+          "end": "13:00",
           "title": "Lunch",
           "isBreak": true
         },
@@ -1692,7 +1726,7 @@
         },
         {
           "start": "15:00",
-          "end": "",
+          "end": "16:00",
           "title": "Poster session II",
           "isBreak": true
         },
@@ -2435,8 +2469,13 @@
         },
         {
           "start": "11:25",
+          "end": "11:35",
+          "title": "Oral talk · GRAS: Guided Reduced-Variance Proposals and Adaptive Selection for Training-Free Reward Alignment in Discrete Diffusion"
+        },
+        {
+          "start": "11:35",
           "end": "11:45",
-          "title": "Oral presentations I"
+          "title": "Oral talk · Loopholing All the Way: Continuous Looping with Discrete Diffusion Models"
         },
         {
           "start": "11:45",
@@ -2456,8 +2495,13 @@
         },
         {
           "start": "15:00",
+          "end": "15:10",
+          "title": "Oral talk · Support Before Frequency in Discrete Diffusion"
+        },
+        {
+          "start": "15:10",
           "end": "15:20",
-          "title": "Oral presentations II"
+          "title": "Oral talk · SOL: Measuring Gaps between Text Distributions by Double Sliced Wasserstein Metrics"
         },
         {
           "start": "15:20",
@@ -3992,8 +4036,23 @@
         },
         {
           "start": "10:05",
+          "end": "10:20",
+          "title": "Recursive self-distillation · Karim Abdel Sadek"
+        },
+        {
+          "start": "10:20",
+          "end": "10:35",
+          "title": "SFT/RL annotation budgets · Jingtan Wang"
+        },
+        {
+          "start": "10:35",
+          "end": "10:50",
+          "title": "Neural cellular automata for language models · Dan Lee"
+        },
+        {
+          "start": "10:50",
           "end": "11:05",
-          "title": "Oral presentations I"
+          "title": "Language models for small-molecule design · Frank Hu"
         },
         {
           "start": "11:05",
@@ -4024,8 +4083,23 @@
         },
         {
           "start": "14:30",
+          "end": "14:45",
+          "title": "On-policy and off-policy distillation · Julianna Piskorz"
+        },
+        {
+          "start": "14:45",
+          "end": "15:00",
+          "title": "Bias in PI-conditioned teachers · Sarthak Harne"
+        },
+        {
+          "start": "15:00",
+          "end": "15:15",
+          "title": "Reasoning from pre-training to post-training · Jingyan Shen"
+        },
+        {
+          "start": "15:15",
           "end": "15:30",
-          "title": "Oral presentations II"
+          "title": "Reward uncertainty in reinforcement learning · Anthony GX-Chen"
         },
         {
           "start": "15:30",
