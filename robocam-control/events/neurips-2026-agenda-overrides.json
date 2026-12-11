@@ -1601,6 +1601,99 @@
         }
       ]
     },
+    "137527": {
+      "location": "Sydney · Hall 2",
+      "date": "2026-12-11",
+      "url": "https://interpscience.github.io/program",
+      "items": [
+        {
+          "start": "09:15",
+          "end": "09:30",
+          "title": "Opening remarks"
+        },
+        {
+          "start": "09:30",
+          "end": "10:10",
+          "title": "Interpretability for safety · Been Kim"
+        },
+        {
+          "start": "10:10",
+          "end": "10:20",
+          "title": "Lightning talk · Francesco Locatello"
+        },
+        {
+          "start": "10:20",
+          "end": "10:30",
+          "title": "Lightning talk · Viktoria Schuster"
+        },
+        {
+          "start": "10:30",
+          "end": "11:05",
+          "title": "Parallel breakouts I",
+          "isBreak": false
+        },
+        {
+          "start": "11:05",
+          "end": "11:15",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "11:15",
+          "end": "12:15",
+          "title": "Contributed talks"
+        },
+        {
+          "start": "12:15",
+          "end": "13:30",
+          "title": "Lunch",
+          "isBreak": true
+        },
+        {
+          "start": "13:30",
+          "end": "14:10",
+          "title": "Invited talk · Peter Koo"
+        },
+        {
+          "start": "14:10",
+          "end": "14:50",
+          "title": "Invited talk · Surya Ganguli"
+        },
+        {
+          "start": "14:50",
+          "end": "15:00",
+          "title": "Break",
+          "isBreak": true
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "title": "Poster session",
+          "isBreak": true
+        },
+        {
+          "start": "16:00",
+          "end": "16:10",
+          "title": "Lightning talk · Chandler Squires"
+        },
+        {
+          "start": "16:10",
+          "end": "16:20",
+          "title": "Lightning talk · Fazl Barez"
+        },
+        {
+          "start": "16:20",
+          "end": "16:55",
+          "title": "Parallel breakouts II",
+          "isBreak": false
+        },
+        {
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Closing"
+        }
+      ]
+    },
     "137528": {
       "location": "Sydney · Hall 1",
       "date": "2026-12-11",
